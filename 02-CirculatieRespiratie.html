@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2&nbsp; Circulatie en Respiratie – Naslagwerk Data Science &amp; Statistiek</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./01-BvGZ.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-fd437c11ef914449285a5c26e0daa494.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles/content.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Ga naar de hoofdinhoud</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Werkbalk">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Schakel zijbalknavigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Pad"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./02-CirculatieRespiratie.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Circulatie en Respiratie</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Zoeken" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Website">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Naslagwerk Data Science &amp; Statistiek</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/EducationTeamJC/naslagwerk_gnk" title="Broncode" class="quarto-navigation-tool px-1" aria-label="Broncode"><i class="bi bi-github"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Zoeken"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Voorwoord</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-BvGZ.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Basis van Gezondheid en Ziekte</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-CirculatieRespiratie.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Circulatie en Respiratie</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Inhoudsopgave</h2>
+   
+  <ul>
+  <li><a href="#leerdoelen" id="toc-leerdoelen" class="nav-link active" data-scroll-target="#leerdoelen"><span class="header-section-number">2.1</span> Leerdoelen</a>
+  <ul class="collapse">
+  <li><a href="#deelleerdoelen" id="toc-deelleerdoelen" class="nav-link" data-scroll-target="#deelleerdoelen">Deelleerdoelen</a></li>
+  </ul></li>
+  <li><a href="#van-steekproef-naar-populatie" id="toc-van-steekproef-naar-populatie" class="nav-link" data-scroll-target="#van-steekproef-naar-populatie"><span class="header-section-number">2.2</span> 2. Van steekproef naar populatie</a>
+  <ul class="collapse">
+  <li><a href="#de-onderzoeksvraag-bepaalt-over-wie-je-iets-wilt-zeggen" id="toc-de-onderzoeksvraag-bepaalt-over-wie-je-iets-wilt-zeggen" class="nav-link" data-scroll-target="#de-onderzoeksvraag-bepaalt-over-wie-je-iets-wilt-zeggen">2.1 De onderzoeksvraag bepaalt over wie je iets wilt zeggen</a></li>
+  <li><a href="#representativiteit-wie-doet-er-mee" id="toc-representativiteit-wie-doet-er-mee" class="nav-link" data-scroll-target="#representativiteit-wie-doet-er-mee">2.2 Representativiteit: wie doet er mee?</a></li>
+  <li><a href="#toevalsvariatie-een-andere-steekproef-geeft-andere-uitkomsten" id="toc-toevalsvariatie-een-andere-steekproef-geeft-andere-uitkomsten" class="nav-link" data-scroll-target="#toevalsvariatie-een-andere-steekproef-geeft-andere-uitkomsten">2.3 Toevalsvariatie: een andere steekproef geeft andere uitkomsten</a></li>
+  <li><a href="#generaliseerbaarheid-gelden-de-resultaten-ook-voor-andere-patiënten" id="toc-generaliseerbaarheid-gelden-de-resultaten-ook-voor-andere-patiënten" class="nav-link" data-scroll-target="#generaliseerbaarheid-gelden-de-resultaten-ook-voor-andere-patiënten">2.4 Generaliseerbaarheid: gelden de resultaten ook voor andere patiënten?</a></li>
+  <li><a href="#denkstap-bij-het-lezen-van-een-artikel" id="toc-denkstap-bij-het-lezen-van-een-artikel" class="nav-link" data-scroll-target="#denkstap-bij-het-lezen-van-een-artikel">2.5 Denkstap bij het lezen van een artikel</a></li>
+  <li><a href="#samenvatting" id="toc-samenvatting" class="nav-link" data-scroll-target="#samenvatting">2.6 Samenvatting</a></li>
+  </ul></li>
+  <li><a href="#data-verkennen-en-visualiseren" id="toc-data-verkennen-en-visualiseren" class="nav-link" data-scroll-target="#data-verkennen-en-visualiseren"><span class="header-section-number">2.3</span> 3. Data verkennen en visualiseren</a>
+  <ul class="collapse">
+  <li><a href="#van-ruwe-gegevens-naar-een-eerste-beeld" id="toc-van-ruwe-gegevens-naar-een-eerste-beeld" class="nav-link" data-scroll-target="#van-ruwe-gegevens-naar-een-eerste-beeld">3.1 Van ruwe gegevens naar een eerste beeld</a></li>
+  <li><a href="#variabelen-wat-wordt-er-gemeten" id="toc-variabelen-wat-wordt-er-gemeten" class="nav-link" data-scroll-target="#variabelen-wat-wordt-er-gemeten">3.2 Variabelen: wat wordt er gemeten?</a></li>
+  <li><a href="#een-dataset-eerst-controleren" id="toc-een-dataset-eerst-controleren" class="nav-link" data-scroll-target="#een-dataset-eerst-controleren">3.3 Een dataset eerst controleren</a></li>
+  <li><a href="#beschrijvende-statistiek-toepassen" id="toc-beschrijvende-statistiek-toepassen" class="nav-link" data-scroll-target="#beschrijvende-statistiek-toepassen">3.4 Beschrijvende statistiek toepassen</a></li>
+  <li><a href="#kies-een-grafiek-die-bij-je-vraag-past" id="toc-kies-een-grafiek-die-bij-je-vraag-past" class="nav-link" data-scroll-target="#kies-een-grafiek-die-bij-je-vraag-past">3.5 Kies een grafiek die bij je vraag past</a></li>
+  <li><a href="#vergelijk-groepen-zorgvuldig" id="toc-vergelijk-groepen-zorgvuldig" class="nav-link" data-scroll-target="#vergelijk-groepen-zorgvuldig">3.6 Vergelijk groepen zorgvuldig</a></li>
+  <li><a href="#samenvatting-1" id="toc-samenvatting-1" class="nav-link" data-scroll-target="#samenvatting-1">3.7 Samenvatting</a></li>
+  </ul></li>
+  <li><a href="#verbanden-correlatie-en-causaliteit" id="toc-verbanden-correlatie-en-causaliteit" class="nav-link" data-scroll-target="#verbanden-correlatie-en-causaliteit"><span class="header-section-number">2.4</span> 4. Verbanden: correlatie en causaliteit</a>
+  <ul class="collapse">
+  <li><a href="#wat-betekent-een-verband" id="toc-wat-betekent-een-verband" class="nav-link" data-scroll-target="#wat-betekent-een-verband">4.1 Wat betekent een verband?</a></li>
+  <li><a href="#correlatie" id="toc-correlatie" class="nav-link" data-scroll-target="#correlatie">4.2 Correlatie</a></li>
+  <li><a href="#correlatie-betekent-niet-automatisch-causaliteit" id="toc-correlatie-betekent-niet-automatisch-causaliteit" class="nav-link" data-scroll-target="#correlatie-betekent-niet-automatisch-causaliteit">4.3 Correlatie betekent niet automatisch causaliteit</a></li>
+  <li><a href="#confounding-een-derde-factor-speelt-mee" id="toc-confounding-een-derde-factor-speelt-mee" class="nav-link" data-scroll-target="#confounding-een-derde-factor-speelt-mee">4.4 Confounding: een derde factor speelt mee</a></li>
+  <li><a href="#wat-zegt-het-onderzoeksontwerp" id="toc-wat-zegt-het-onderzoeksontwerp" class="nav-link" data-scroll-target="#wat-zegt-het-onderzoeksontwerp">4.5 Wat zegt het onderzoeksontwerp?</a></li>
+  <li><a href="#vragen-bij-een-gevonden-verband" id="toc-vragen-bij-een-gevonden-verband" class="nav-link" data-scroll-target="#vragen-bij-een-gevonden-verband">4.6 Vragen bij een gevonden verband</a></li>
+  <li><a href="#samenvatting-2" id="toc-samenvatting-2" class="nav-link" data-scroll-target="#samenvatting-2">4.7 Samenvatting</a></li>
+  </ul></li>
+  <li><a href="#wanneer-kunnen-cijfers-misleiden" id="toc-wanneer-kunnen-cijfers-misleiden" class="nav-link" data-scroll-target="#wanneer-kunnen-cijfers-misleiden"><span class="header-section-number">2.5</span> 5. Wanneer kunnen cijfers misleiden?</a>
+  <ul class="collapse">
+  <li><a href="#een-correct-getal-kan-toch-een-verkeerd-beeld-geven" id="toc-een-correct-getal-kan-toch-een-verkeerd-beeld-geven" class="nav-link" data-scroll-target="#een-correct-getal-kan-toch-een-verkeerd-beeld-geven">5.1 Een correct getal kan toch een verkeerd beeld geven</a></li>
+  <li><a href="#absolute-en-relatieve-verschillen" id="toc-absolute-en-relatieve-verschillen" class="nav-link" data-scroll-target="#absolute-en-relatieve-verschillen">5.2 Absolute en relatieve verschillen</a></li>
+  <li><a href="#let-op-de-noemer" id="toc-let-op-de-noemer" class="nav-link" data-scroll-target="#let-op-de-noemer">5.3 Let op de noemer</a></li>
+  <li><a href="#gemiddelden-zonder-spreiding-of-context" id="toc-gemiddelden-zonder-spreiding-of-context" class="nav-link" data-scroll-target="#gemiddelden-zonder-spreiding-of-context">5.4 Gemiddelden zonder spreiding of context</a></li>
+  <li><a href="#misleidende-grafieken" id="toc-misleidende-grafieken" class="nav-link" data-scroll-target="#misleidende-grafieken">5.5 Misleidende grafieken</a></li>
+  <li><a href="#onmogelijke-of-onwaarschijnlijke-waarden" id="toc-onmogelijke-of-onwaarschijnlijke-waarden" class="nav-link" data-scroll-target="#onmogelijke-of-onwaarschijnlijke-waarden">5.6 Onmogelijke of onwaarschijnlijke waarden</a></li>
+  <li><a href="#conclusies-die-verder-gaan-dan-de-gegevens" id="toc-conclusies-die-verder-gaan-dan-de-gegevens" class="nav-link" data-scroll-target="#conclusies-die-verder-gaan-dan-de-gegevens">5.7 Conclusies die verder gaan dan de gegevens</a></li>
+  <li><a href="#samenvatting-3" id="toc-samenvatting-3" class="nav-link" data-scroll-target="#samenvatting-3">5.8 Samenvatting</a></li>
+  </ul></li>
+  <li><a href="#bias-systematische-vertekening-van-onderzoeksresultaten" id="toc-bias-systematische-vertekening-van-onderzoeksresultaten" class="nav-link" data-scroll-target="#bias-systematische-vertekening-van-onderzoeksresultaten"><span class="header-section-number">2.6</span> 6. Bias: systematische vertekening van onderzoeksresultaten</a>
+  <ul class="collapse">
+  <li><a href="#wat-is-bias" id="toc-wat-is-bias" class="nav-link" data-scroll-target="#wat-is-bias">6.1 Wat is bias?</a></li>
+  <li><a href="#selectiebias" id="toc-selectiebias" class="nav-link" data-scroll-target="#selectiebias">6.2 Selectiebias</a></li>
+  <li><a href="#informatiebias-en-meetfouten" id="toc-informatiebias-en-meetfouten" class="nav-link" data-scroll-target="#informatiebias-en-meetfouten">6.3 Informatiebias en meetfouten</a></li>
+  <li><a href="#herinneringsbias-en-uitvalbias" id="toc-herinneringsbias-en-uitvalbias" class="nav-link" data-scroll-target="#herinneringsbias-en-uitvalbias">6.4 Herinneringsbias en uitvalbias</a></li>
+  <li><a href="#hoe-kun-je-bias-herkennen-en-beperken" id="toc-hoe-kun-je-bias-herkennen-en-beperken" class="nav-link" data-scroll-target="#hoe-kun-je-bias-herkennen-en-beperken">6.5 Hoe kun je bias herkennen en beperken?</a></li>
+  <li><a href="#bias-versus-toevalsvariatie" id="toc-bias-versus-toevalsvariatie" class="nav-link" data-scroll-target="#bias-versus-toevalsvariatie">6.6 Bias versus toevalsvariatie</a></li>
+  <li><a href="#samenvatting-4" id="toc-samenvatting-4" class="nav-link" data-scroll-target="#samenvatting-4">6.7 Samenvatting</a></li>
+  </ul></li>
+  <li><a href="#statistiek-kritisch-beoordelen-in-de-medische-praktijk" id="toc-statistiek-kritisch-beoordelen-in-de-medische-praktijk" class="nav-link" data-scroll-target="#statistiek-kritisch-beoordelen-in-de-medische-praktijk"><span class="header-section-number">2.7</span> 7. Statistiek kritisch beoordelen in de medische praktijk</a>
+  <ul class="collapse">
+  <li><a href="#van-getal-naar-klinische-conclusie" id="toc-van-getal-naar-klinische-conclusie" class="nav-link" data-scroll-target="#van-getal-naar-klinische-conclusie">7.1 Van getal naar klinische conclusie</a></li>
+  <li><a href="#praktisch-stappenplan-voor-het-lezen-van-een-medisch-resultaat" id="toc-praktisch-stappenplan-voor-het-lezen-van-een-medisch-resultaat" class="nav-link" data-scroll-target="#praktisch-stappenplan-voor-het-lezen-van-een-medisch-resultaat">7.2 Praktisch stappenplan voor het lezen van een medisch resultaat</a></li>
+  <li><a href="#voorbeeld-een-nieuwsbericht-over-een-behandeling" id="toc-voorbeeld-een-nieuwsbericht-over-een-behandeling" class="nav-link" data-scroll-target="#voorbeeld-een-nieuwsbericht-over-een-behandeling">7.3 Voorbeeld: een nieuwsbericht over een behandeling</a></li>
+  <li><a href="#klinische-betekenis-en-statistische-uitkomsten" id="toc-klinische-betekenis-en-statistische-uitkomsten" class="nav-link" data-scroll-target="#klinische-betekenis-en-statistische-uitkomsten">7.4 Klinische betekenis en statistische uitkomsten</a></li>
+  <li><a href="#samenvatting-5" id="toc-samenvatting-5" class="nav-link" data-scroll-target="#samenvatting-5">7.5 Samenvatting</a></li>
+  </ul></li>
+  <li><a href="#eindoverzicht" id="toc-eindoverzicht" class="nav-link" data-scroll-target="#eindoverzicht"><span class="header-section-number">2.8</span> 8. Eindoverzicht</a></li>
+  <li><a href="#oefenen" id="toc-oefenen" class="nav-link" data-scroll-target="#oefenen"><span class="header-section-number">2.9</span> 9. Oefenen</a>
+  <ul class="collapse">
+  <li><a href="#vraag-1-steekproef-en-populatie" id="toc-vraag-1-steekproef-en-populatie" class="nav-link" data-scroll-target="#vraag-1-steekproef-en-populatie">Vraag 1 – Steekproef en populatie</a></li>
+  <li><a href="#vraag-2-toevalsvariatie" id="toc-vraag-2-toevalsvariatie" class="nav-link" data-scroll-target="#vraag-2-toevalsvariatie">Vraag 2 – Toevalsvariatie</a></li>
+  <li><a href="#vraag-3-dataverkenning" id="toc-vraag-3-dataverkenning" class="nav-link" data-scroll-target="#vraag-3-dataverkenning">Vraag 3 – Dataverkenning</a></li>
+  <li><a href="#vraag-4-correlatie-en-causaliteit" id="toc-vraag-4-correlatie-en-causaliteit" class="nav-link" data-scroll-target="#vraag-4-correlatie-en-causaliteit">Vraag 4 – Correlatie en causaliteit</a></li>
+  <li><a href="#vraag-5-absolute-en-relatieve-verschillen" id="toc-vraag-5-absolute-en-relatieve-verschillen" class="nav-link" data-scroll-target="#vraag-5-absolute-en-relatieve-verschillen">Vraag 5 – Absolute en relatieve verschillen</a></li>
+  <li><a href="#vraag-6-selectiebias" id="toc-vraag-6-selectiebias" class="nav-link" data-scroll-target="#vraag-6-selectiebias">Vraag 6 – Selectiebias</a></li>
+  <li><a href="#vraag-7-conclusie-beoordelen" id="toc-vraag-7-conclusie-beoordelen" class="nav-link" data-scroll-target="#vraag-7-conclusie-beoordelen">Vraag 7 – Conclusie beoordelen</a></li>
+  <li><a href="#vraag-8-kritisch-lezen" id="toc-vraag-8-kritisch-lezen" class="nav-link" data-scroll-target="#vraag-8-kritisch-lezen">Vraag 8 – Kritisch lezen</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-circulatie" class="quarto-section-identifier"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Circulatie en Respiratie</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Welkom bij het data science en statistiekdeel van het vak Circulatie en Respiratie! In dit onderdeel bouwen we voort op de kennis die je hebt opgedaan in <a href="./01-BvGZ.html#sec-bvgz">Basis van Gezondheid en Ziekte (BvGZ)</a>. Je verdiept je verder in data science en statistiek in de geneeskunde en we gaan verder met leren hoe je medische gegevens systematisch kunt verkennen en kritisch kan beoordelen.</p>
+<p>Want: hoe weet je of de resultaten van een onderzoek ook gelden voor andere patiënten? Wat kun je op basis van een steekproef van patiënten zeggen over een hele populatie van patiënten? En hoe voorkom je dat je conclusies trekt die niet door je gegevens worden ondersteund?</p>
+<p>We beginnen met de relatie tussen steekproef en populatie. Daarna maak je kennis met data science: hoe kun je gegevens verkennen, patronen ontdekken en data visualiseren? Vervolgens kijken we kritisch naar het gebruik en misbruik van statistiek. Je leert onder andere waarom correlatie niet automatisch causaliteit betekent en hoe selectiebias en misleidende statistieken tot verkeerde conclusies kunnen leiden.</p>
+<p>Het doel is dat je statistische informatie uit wetenschappelijke artikelen, de media en de klinische praktijk kritisch kunt beoordelen. Zo ontwikkel je de vaardigheden om medische onderzoeksresultaten op waarde te schatten en deze op een verantwoorde manier te gebruiken. Dezelfde vragen gelden wanneer resultaten of waarschuwingen uit data of een predictiemodel komen: je wilt weten op welke patiënten die data zijn gebaseerd.</p>
+<p>We beginnen met de leerdoelen waarop dit onderwijs is gebaseerd. Daarna volgt het naslagwerk, waarin je de uitleg, voorbeelden en toepassingen van de verschillende onderwerpen kunt terugvinden.</p>
+<p>Data science en statistiek leer je niet alleen door de theorie te bestuderen, maar vooral door deze toe te passen op voorbeelden uit de medische praktijk. Neem daarom de tijd om de voorbeelden te bekijken en probeer steeds zelf na te denken over wat je uit de gegevens kunt concluderen. En minstens zo belangrijk: wat je er niet uit kunt concluderen.</p>
+<p>Veel leerplezier!</p>
+<section id="leerdoelen" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="leerdoelen"><span class="header-section-number">2.1</span> Leerdoelen</h2>
+<p>De student kan statistische gegevens uit medisch-wetenschappelijk onderzoek <strong>kritisch interpreteren en beoordelen</strong>, met aandacht voor de relatie tussen <strong>steekproef</strong> en <strong>populatie</strong>, het <strong>verkennen</strong> van data en mogelijke <strong>misleidende interpretaties</strong> van statistische resultaten.</p>
+<section id="deelleerdoelen" class="level3">
+<h3 class="anchored" data-anchor-id="deelleerdoelen">Deelleerdoelen</h3>
+<ol type="1">
+<li>Het verschil uitleggen tussen een steekproef en een populatie.</li>
+<li>Uitleggen waarom onderzoeksresultaten uit een steekproef niet zomaar gelden voor de gehele populatie.</li>
+<li>Het belang van representativiteit en de invloed van toevalsvariatie op onderzoeksresultaten beschrijven.</li>
+<li>Uitleggen hoe je een dataset systematisch kunt verkennen en welke rol beschrijvende statistiek en datavisualisatie daarbij spelen.</li>
+<li>Geschikte grafieken kiezen om patronen, verdelingen en verbanden in medische gegevens zichtbaar te maken.</li>
+<li>Een statistisch verband (correlatie) herkennen en uitleggen waarom dit niet automatisch een oorzakelijk verband (causaliteit) betekent.</li>
+<li>Voorbeelden van misleidend of onjuist statistisch gebruik herkennen, waaronder onmogelijke statistiek en conclusies die niet door de gepresenteerde gegevens worden ondersteund.</li>
+<li>Uitleggen wat selectiebias is en hoe dit de interpretatie en generaliseerbaarheid van onderzoeksresultaten kan beïnvloeden.</li>
+<li>Statistische gegevens uit wetenschappelijke artikelen, de media en de klinische praktijk kritisch beoordelen.</li>
+</ol>
+</section>
+</section>
+<section id="van-steekproef-naar-populatie" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="van-steekproef-naar-populatie"><span class="header-section-number">2.2</span> 2. Van steekproef naar populatie</h2>
+<section id="de-onderzoeksvraag-bepaalt-over-wie-je-iets-wilt-zeggen" class="level3">
+<h3 class="anchored" data-anchor-id="de-onderzoeksvraag-bepaalt-over-wie-je-iets-wilt-zeggen">2.1 De onderzoeksvraag bepaalt over wie je iets wilt zeggen</h3>
+<p>Stel: een onderzoeker wil weten hoe hoog de systolische bloeddruk gemiddeld is bij volwassenen met hypertensie in Nederland. Het is niet haalbaar om bij iedere volwassene met hypertensie in Nederland een bloeddrukmeting te doen. Daarom onderzoek de onderzoeker slechts een deel van deze groep: de steekproef.</p>
+<p>Het is belangrijk om vooraf precies te bepalen over wie je met je onderzoek een uitspraak wil doen (oftewel: de populatie). Een onderzoek onder patiënten van een gespecialiseerd hartcentrum kan bijvoorbeeld informatie geven over patiënten met complexe hartziekten, maar is misschien niet toepasbaar op alle mensen met hart- en vaatziekten.</p>
+<ul>
+<li><strong>Populatie:</strong> de volledige groep personen of observaties waarover je iets wilt weten.</li>
+<li><strong>Doelpopulatie:</strong> de groep waarop de onderzoeker de conclusies wil toepassen.</li>
+<li><strong>Steekproef:</strong> de personen die daadwerkelijk aan het onderzoek deelnemen, danwel in je dataset zitten.</li>
+</ul>
+<p>De doelpopulatie en de onderzochte steekproef zijn dus niet hetzelfde. Bij het lezen van een onderzoek moet je steeds nagaan hoe groot de afstand tussen beide groepen is.</p>
+</section>
+<section id="representativiteit-wie-doet-er-mee" class="level3">
+<h3 class="anchored" data-anchor-id="representativiteit-wie-doet-er-mee">2.2 Representativiteit: wie doet er mee?</h3>
+<p>Een steekproef is bruikbaar voor een bepaalde onderzoeksvraag en doelpopulatie, wanneer de deelnemers voldoende overeenkomen qua kenmerken die relevant zijn voor die vraag. Dit noemen we representativiteit.</p>
+<p>Denk aan een onderzoek naar een nieuwe behandeling voor COPD. Als vrijwel alle deelnemers afkomstig zijn uit gespecialiseerde academische longcentra, kunnen zij verschillen van patiënten die uitsluitend door de huisarts worden behandeld. Mogelijk hebben zij ernstigere klachten, meer bijkomende aandoeningen of al meerdere behandelingen geprobeerd. Hetzelfde geldt voor een risicoscore of model dat vooral op gegevens uit gespecialiseerde centra is gebaseerd: die uitkomsten zijn niet automatisch toepasbaar op patiënten in de huisartsenpraktijk.</p>
+<p>Een <strong>aselecte steekproef</strong> wordt geselecteerd met een toevalsprocedure. Dat kan de kans op systematische over- of ondervertegenwoordiging verkleinen. Het garandeert echter niet dat een kleine steekproef precies op de populatie lijkt. Bij een <strong>gemakssteekproef</strong> worden deelnemers geselecteerd omdat ze gemakkelijk beschikbaar zijn, bijvoorbeeld patiënten die op een bepaalde polikliniek komen. Dat is praktisch, maar kan de representativiteit beperken.</p>
+<p>Let op: Een dataset kan voor de ene vraag goed bruikbaar zijn en voor een andere vraag minder geschikt. Een gedane steekproef kan dus representatief zijn voor bepaalde vragen en voor andere niet.</p>
+</section>
+<section id="toevalsvariatie-een-andere-steekproef-geeft-andere-uitkomsten" class="level3">
+<h3 class="anchored" data-anchor-id="toevalsvariatie-een-andere-steekproef-geeft-andere-uitkomsten">2.3 Toevalsvariatie: een andere steekproef geeft andere uitkomsten</h3>
+<p>Zelfs wanneer deelnemers op een geschikte manier worden geselecteerd, zal een andere steekproef meestal niet exact dezelfde uitkomst geven. Dit heet toevalsvariatie of steekproefvariatie.</p>
+<p>In het onderstaande voorbeeld wordt een fictieve populatie met bloeddrukwaarden gemaakt. Daarna worden herhaaldelijk steekproeven getrokken. De figuur laat zien dat de gemiddelden van die steekproeven variëren. Bij een grotere steekproef liggen de gemiddelden doorgaans dichter bij het populatiegemiddelde.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="02-CirculatieRespiratie_files/figure-html/steekproef-simulatie-1.png" class="img-fluid figure-img" width="672"></p>
+<figcaption>Verdeling van gemiddelden uit herhaalde steekproeven. De verticale lijn geeft het gemiddelde van de gesimuleerde populatie weer.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Een grotere steekproef verkleint meestal de invloed van toevalsvariatie op een gemiddelde of percentage. Dat geldt onder vergelijkbare omstandigheden, bijvoorbeeld wanneer de steekproeven op dezelfde manier worden getrokken.</p>
+<p><strong>Een grotere steekproef lost selectief of onjuist verzamelen van gegevens niet op.</strong> Als vooral patiënten met zeer ernstige COPD worden geïncludeerd, maakt het toevoegen van nog meer vergelijkbare ernstige COPD patiënten de steekproef niet automatisch representatief voor alle mensen met COPD. Er zijn namelijk ook mensen met COPD met minder klachten.</p>
+</section>
+<section id="generaliseerbaarheid-gelden-de-resultaten-ook-voor-andere-patiënten" class="level3">
+<h3 class="anchored" data-anchor-id="generaliseerbaarheid-gelden-de-resultaten-ook-voor-andere-patiënten">2.4 Generaliseerbaarheid: gelden de resultaten ook voor andere patiënten?</h3>
+<p>Generaliseerbaarheid beschrijft in hoeverre onderzoeksresultaten toepasbaar zijn op andere patiënten of op de doelpopulatie. Dit vraagt om een inhoudelijke beoordeling. Stel jezelf bij een onderzoek de volgende vragen:</p>
+<ul>
+<li>Wie zijn onderzocht en wie niet?</li>
+<li>Hoe zijn deelnemers geworven en geselecteerd?</li>
+<li>Hoe oud waren de deelnemers en hoe ernstig was hun ziekte?</li>
+<li>Hadden zij andere aandoeningen of gebruikten zij andere medicatie?</li>
+<li>Vonden de metingen plaats in een gespecialiseerd centrum of in de dagelijkse zorg?</li>
+<li>Lijkt de patiënt op wie je de uitkomst wilt toepassen voldoende op de deelnemers aan het onderzoek?</li>
+</ul>
+<p><strong>Voorbeeld:</strong> een behandeling blijkt in een onderzoek effectiever bij mensen met een specifiek type slagaderverkalking na een biopt in een gespecialiseerd ziekenhuis. Dat is relevante informatie. Voor toepassing bij een patiënt in de huisartsenpraktijk moet je echter nagaan of de onderzochte patiënten vergelijkbaar zijn en of het type slagaderverkalking bij deze patiënten uberhaupt (makkelijk) te bepalen is.</p>
+<p>Generaliseerbaarheid gaat dus ook over de vraag of de patiënten in de onderzoeks- of trainingsdata voldoende lijken op de patiënt voor wie je de uitkomst wilt gebruiken.</p>
+</section>
+<section id="denkstap-bij-het-lezen-van-een-artikel" class="level3">
+<h3 class="anchored" data-anchor-id="denkstap-bij-het-lezen-van-een-artikel">2.5 Denkstap bij het lezen van een artikel</h3>
+<p>Een artikel vermeldt: <em>“Het SMART2-risicomodel identificeerde twee keer zoveel patiënten bij wie een intensieve behandeling geïndiceerd bleek.”</em></p>
+<p>Voordat je deze uitkomst toepast, wil je weten: - Bij welke patiënten is dit gemeten? - Hoeveel patiënten deden mee? - Hoe zijn zij geselecteerd? - Was er een vergelijkingsgroep? - Is de onderzochte groep vergelijkbaar met de patiënten voor wie je de tool of behandeling overweegt?</p>
+<p>Een conclussie is pas goed te interpreteren wanneer je deze context kent.</p>
+<p>Stel dezelfde vragen wanneer een artikel bijvoorbeeld stelt <em>“De gemiddelde systolische bloeddruk daalde na behandeling met 8 mmHg.”</em>.</p>
+</section>
+<section id="samenvatting" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting">2.6 Samenvatting</h3>
+<ul>
+<li>De populatie is de groep waarover je iets wilt weten; de steekproef bestaat uit de daadwerkelijk onderzochte personen.</li>
+<li>Representativiteit gaat over de overeenkomst tussen steekproef en doelpopulatie voor de onderzoeksvraag.</li>
+<li>Verschillende steekproeven geven door toevalsvariatie meestal iets verschillende uitkomsten.</li>
+<li>Een grotere steekproef verkleint doorgaans toevalsvariatie, maar herstelt geen systematische selectiefout.</li>
+<li>Generaliseerbaarheid moet je beoordelen aan de hand van de deelnemers, de selectie en de onderzoekscontext.</li>
+</ul>
+</section>
+</section>
+<section id="data-verkennen-en-visualiseren" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="data-verkennen-en-visualiseren"><span class="header-section-number">2.3</span> 3. Data verkennen en visualiseren</h2>
+<section id="van-ruwe-gegevens-naar-een-eerste-beeld" class="level3">
+<h3 class="anchored" data-anchor-id="van-ruwe-gegevens-naar-een-eerste-beeld">3.1 Van ruwe gegevens naar een eerste beeld</h3>
+<p>Voordat je een dataset interpreteert, is het verstandig deze systematisch te verkennen. Dit wordt ook wel <em>exploratory data analysis</em> genoemd. In data science is dit een vaste eerste stap: eerst de gegevens begrijpen, daarna pas verder interpreteren. Het doel is niet om meteen een verklaring te vinden, maar om eerst te begrijpen wat er in de gegevens staat.</p>
+<p>Bij medische gegevens kun je denken aan bloeddruk, hartfrequentie, leeftijd, cholesterol, FEV1, rookstatus of ziekenhuisopnameduur. Een systematische verkenning helpt je onder andere om te ontdekken of waarden ontbreken, of er onwaarschijnlijke metingen zijn en of groepen opvallend van elkaar verschillen.</p>
+<p>Een praktische volgorde is:</p>
+<ol type="1">
+<li>Bekijk de opbouw van de dataset: hoeveel patiënten en variabelen zijn er?</li>
+<li>Controleer definities, eenheden en meetmomenten.</li>
+<li>Bekijk ontbrekende en opvallende waarden.</li>
+<li>Bepaal het type van iedere variabele.</li>
+<li>Vat numerieke en categorische variabelen samen.</li>
+<li>Maak grafieken die passen bij de vraag.</li>
+<li>Beschrijf wat je ziet, zonder direct een oorzaak te veronderstellen.</li>
+</ol>
+</section>
+<section id="variabelen-wat-wordt-er-gemeten" class="level3">
+<h3 class="anchored" data-anchor-id="variabelen-wat-wordt-er-gemeten">3.2 Variabelen: wat wordt er gemeten?</h3>
+<p>Een variabele is een kenmerk dat per persoon of observatie kan verschillen. De basisindeling in <a href="./01-BvGZ.html#sec-type-gegevens">categorische en numerieke variabelen</a> is behandeld in <a href="./01-BvGZ.html#sec-bvgz">BvGZ</a>.</p>
+<ul>
+<li><strong><a href="./01-BvGZ.html#sec-type-gegevens">Categorische variabelen</a></strong> delen personen in groepen in, bijvoorbeeld rookstatus, behandelgroep of aanwezigheid van een diagnose.</li>
+<li><strong><a href="./01-BvGZ.html#sec-type-gegevens">Numerieke variabelen</a></strong> geven een hoeveelheid of meting weer, bijvoorbeeld leeftijd, systolische bloeddruk of FEV1.</li>
+<li><strong>Discreet numeriek:</strong> een telbare hoeveelheid, zoals het aantal ziekenhuisopnames.</li>
+<li><strong>Continu numeriek:</strong> een meting die in principe veel waarden binnen een bereik kan aannemen, zoals bloeddruk of lengte.</li>
+</ul>
+<p>Het type variabele bepaalt mede welke samenvatting en grafiek geschikt zijn.</p>
+</section>
+<section id="een-dataset-eerst-controleren" class="level3">
+<h3 class="anchored" data-anchor-id="een-dataset-eerst-controleren">3.3 Een dataset eerst controleren</h3>
+<p>Een dataset kan fouten of onvolledige gegevens bevatten. Denk aan: - Een bloeddruk van 850 mmHg door een invoerfout. - Een leeftijd die buiten het mogelijke bereik valt. - Een ontbrekende longfunctiemeting. - Dezelfde patiënt die per ongeluk twee keer is opgenomen. - Bloeddrukwaarden die in de ene rij in mmHg en in een andere rij in kPa zijn ingevoerd. - Verschillende schrijfwijzen voor dezelfde categorie, zoals <code>roker</code>, <code>Roker</code> en <code>ja</code>.</p>
+<p>Ontbrekende waarden mag je niet automatisch vervangen door nul of door het gemiddelde. Nul kan een echte waarde betekenen, terwijl een ontbrekende meting betekent dat de waarde niet bekend is. Bovendien kan het ontbreken van gegevens samenhangen met de gezondheidstoestand van de patiënt.</p>
+</section>
+<section id="beschrijvende-statistiek-toepassen" class="level3">
+<h3 class="anchored" data-anchor-id="beschrijvende-statistiek-toepassen">3.4 Beschrijvende statistiek toepassen</h3>
+<p>In <a href="./01-BvGZ.html#sec-bvgz">BvGZ</a> zijn <a href="./01-BvGZ.html#sec-gemiddelde-mediaan">gemiddelde</a>, <a href="./01-BvGZ.html#sec-gemiddelde-mediaan">mediaan</a>, <a href="./01-BvGZ.html#sec-spreidingsbreedte">bereik</a>, <a href="./01-BvGZ.html#sec-standaarddeviatie">standaarddeviatie</a> en <a href="./01-BvGZ.html#sec-iqr">interkwartielafstand</a> besproken. Hier gebruiken we die maten om medische gegevens te vergelijken.</p>
+<ul>
+<li>Het <strong><a href="./01-BvGZ.html#sec-gemiddelde-mediaan">gemiddelde</a></strong> geeft het rekenkundig gemiddelde van de waarden.</li>
+<li>De <strong><a href="./01-BvGZ.html#sec-gemiddelde-mediaan">mediaan</a></strong> is de middelste waarde na rangschikking.</li>
+<li>De <strong><a href="./01-BvGZ.html#sec-standaarddeviatie">standaarddeviatie (SD)</a></strong> beschrijft hoe sterk waarden rond het gemiddelde verspreid liggen.</li>
+<li>De <strong><a href="./01-BvGZ.html#sec-iqr">interkwartielafstand (IQR)</a></strong> beschrijft de spreiding van de middelste helft van de waarden.</li>
+</ul>
+<p>Het gemiddelde kan sterk worden beïnvloed door <a href="./01-BvGZ.html#sec-uitschieters">uitschieters</a>. Bij een scheve verdeling of duidelijke uitschieters kan de mediaan met IQR daarom een beter beeld geven. Bij een ongeveer symmetrische verdeling kan gemiddelde met SD passend zijn.</p>
+<p><strong>Fictief voorbeeld: bloeddruk in twee groepen</strong></p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 2 × 6
+  groep                  n gemiddelde    sd mediaan   IQR
+  &lt;chr&gt;              &lt;int&gt;      &lt;dbl&gt; &lt;dbl&gt;   &lt;dbl&gt; &lt;dbl&gt;
+1 Gebruikelijke zorg    60       138.  17.3    139.  18.9
+2 Nieuwe interventie    60       133.  12.8    133.  16.7</code></pre>
+</div>
+</div>
+<p>De tabel beschrijft de bloeddruk in beide groepen. Je ziet niet alleen de gemiddelden, maar ook de spreiding en de mediaan. Een verschil tussen groepsgemiddelden bewijst op zichzelf niet dat de interventie het verschil heeft veroorzaakt. Daarvoor moet je onder andere weten hoe de groepen zijn samengesteld en of er andere relevante verschillen tussen de groepen bestaan.</p>
+</section>
+<section id="kies-een-grafiek-die-bij-je-vraag-past" class="level3">
+<h3 class="anchored" data-anchor-id="kies-een-grafiek-die-bij-je-vraag-past">3.5 Kies een grafiek die bij je vraag past</h3>
+<p>De belangrijkste <a href="./01-BvGZ.html#sec-welke-grafiek">grafiektypen</a> zijn in <a href="./01-BvGZ.html#sec-bvgz">BvGZ</a> geïntroduceerd. Hieronder ligt de nadruk op het toepassen ervan bij medische vragen.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Vraag</th>
+<th>Geschikte grafiek</th>
+<th>Voorbeeld</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hoe is één numerieke variabele verdeeld?</td>
+<td><a href="./01-BvGZ.html#sec-histogram">Histogram</a></td>
+<td>Verdeling van FEV1</td>
+</tr>
+<tr class="even">
+<td>Hoe verschilt een numerieke variabele tussen groepen?</td>
+<td><a href="./01-BvGZ.html#sec-boxplot">Boxplot</a></td>
+<td>Bloeddruk per behandelgroep</td>
+</tr>
+<tr class="odd">
+<td>Hoe vaak komt een categorie voor?</td>
+<td><a href="./01-BvGZ.html#sec-histogram">Staafdiagram</a></td>
+<td>Aantal patiënten per rookstatus</td>
+</tr>
+<tr class="even">
+<td>Hoe hangen twee numerieke variabelen samen?</td>
+<td><a href="./01-BvGZ.html#sec-spreidingsdiagram">Spreidingsdiagram</a></td>
+<td>Leeftijd en systolische bloeddruk</td>
+</tr>
+<tr class="odd">
+<td>Hoe verandert een meting in de tijd?</td>
+<td><a href="./01-BvGZ.html#sec-lijngrafiek">Lijngrafiek</a></td>
+<td>Hartfrequentie tijdens inspanning</td>
+</tr>
+</tbody>
+</table>
+<section id="histogram-de-verdeling-bekijken" class="level4">
+<h4 class="anchored" data-anchor-id="histogram-de-verdeling-bekijken">Histogram: de verdeling bekijken</h4>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="02-CirculatieRespiratie_files/figure-html/histogram-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Let bij een <a href="./01-BvGZ.html#sec-histogram">histogram</a> op de vorm van de verdeling, de spreiding, eventuele uitschieters en mogelijke meerdere pieken. De gekozen klassebreedte beïnvloedt hoe de verdeling eruitziet.</p>
+</section>
+<section id="boxplot-groepen-vergelijken" class="level4">
+<h4 class="anchored" data-anchor-id="boxplot-groepen-vergelijken">Boxplot: groepen vergelijken</h4>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="02-CirculatieRespiratie_files/figure-html/boxplot-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Een <a href="./01-BvGZ.html#sec-boxplot">boxplot</a> toont de <a href="./01-BvGZ.html#sec-gemiddelde-mediaan">mediaan</a>, de kwartielen en mogelijke <a href="./01-BvGZ.html#sec-uitschieters">uitschieters</a> volgens de gebruikte boxplotdefinitie. Een punt buiten de whiskers is niet automatisch een meetfout. Controleer zo’n waarde in de context van de dataset.</p>
+</section>
+</section>
+<section id="vergelijk-groepen-zorgvuldig" class="level3">
+<h3 class="anchored" data-anchor-id="vergelijk-groepen-zorgvuldig">3.6 Vergelijk groepen zorgvuldig</h3>
+<p>Een verschil tussen twee groepen kan op meerdere manieren zichtbaar worden gemaakt. Kijk niet alleen naar één samenvattend getal. Let ook op: - De omvang van beide groepen. - De spreiding binnen de groepen. - Overlap tussen de verdelingen. - Uitschieters en ontbrekende waarden. - Verschillen in leeftijd, ziekte-ernst of andere kenmerken tussen de groepen.</p>
+<p>Een groepsgemiddelde beschrijft niet iedere individuele patiënt. Twee groepen kunnen hetzelfde gemiddelde hebben en toch heel verschillende verdelingen. Omgekeerd kunnen gemiddelden verschillen terwijl de individuele waarden sterk overlappen.</p>
+</section>
+<section id="samenvatting-1" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-1">3.7 Samenvatting</h3>
+<p>Verken een dataset in een vaste volgorde: controleer de opbouw en datakwaliteit, bepaal het type variabelen, vat gegevens samen en kies passende grafieken. Beschrijf eerst wat je daadwerkelijk ziet. Een patroon in de gegevens is een aanleiding voor verder onderzoek, niet automatisch een verklaring. Goede dataverkenning en controle op datakwaliteit zijn daarmee ook een voorwaarde om scores of modellen op waarde te schatten.</p>
+</section>
+</section>
+<section id="verbanden-correlatie-en-causaliteit" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="verbanden-correlatie-en-causaliteit"><span class="header-section-number">2.4</span> 4. Verbanden: correlatie en causaliteit</h2>
+<section id="wat-betekent-een-verband" class="level3">
+<h3 class="anchored" data-anchor-id="wat-betekent-een-verband">4.1 Wat betekent een verband?</h3>
+<p>Soms wil je weten of twee kenmerken samenhangen. Bijvoorbeeld: - Hangt leeftijd samen met systolische bloeddruk? - Hebben patiënten met een lagere FEV1 vaker een ziekenhuisopname? - Hangt het aantal sigaretten per dag samen met longfunctie?</p>
+<p>Een spreidingsdiagram kan een eerste indruk geven van het verband tussen twee numerieke variabelen.</p>
+</section>
+<section id="correlatie" class="level3">
+<h3 class="anchored" data-anchor-id="correlatie">4.2 Correlatie</h3>
+<p>Correlatie beschrijft de richting en sterkte van een lineair verband tussen twee numerieke variabelen. De Pearson-correlatiecoëfficiënt, aangeduid met <em>r</em>, loopt van -1 tot +1.</p>
+<ul>
+<li><strong>Positieve correlatie:</strong> hogere waarden van de ene variabele gaan doorgaans samen met hogere waarden van de andere.</li>
+<li><strong>Negatieve correlatie:</strong> hogere waarden van de ene variabele gaan doorgaans samen met lagere waarden van de andere.</li>
+<li><strong>Correlatie rond nul:</strong> er is weinig of geen lineair verband. Een niet-lineair verband kan nog steeds bestaan.</li>
+</ul>
+<p>Een correlatiecoëfficiënt vat een verband samen, maar laat niet zien of er uitschieters zijn, of het verband rechtlijnig is en of verschillende subgroepen een rol spelen. Bekijk daarom altijd ook de spreidingsgrafiek.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="02-CirculatieRespiratie_files/figure-html/correlatie-voorbeeld-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>De figuur laat in deze gesimuleerde gegevens een positief verband zien. Dat betekent niet dat leeftijd bij iedere individuele patiënt de bloeddruk volledig verklaart.</p>
+</section>
+<section id="correlatie-betekent-niet-automatisch-causaliteit" class="level3">
+<h3 class="anchored" data-anchor-id="correlatie-betekent-niet-automatisch-causaliteit">4.3 Correlatie betekent niet automatisch causaliteit</h3>
+<p>Een verband tussen twee variabelen betekent niet automatisch dat de ene variabele de andere veroorzaakt. Er zijn verschillende mogelijke verklaringen:</p>
+<ol type="1">
+<li><strong>Causaliteit:</strong> A beïnvloedt B.</li>
+<li><strong>Omgekeerde causaliteit:</strong> B beïnvloedt A in plaats van andersom.</li>
+<li><strong>Confounding:</strong> een derde variabele hangt samen met zowel A als B en kan het gevonden verband (deels) verklaren.</li>
+<li><strong>Toeval:</strong> het waargenomen verband is ontstaan door toevallige variatie.</li>
+</ol>
+<p><strong>Medisch voorbeeld:</strong> in een observationeel onderzoek wordt een verband gevonden tussen lichamelijke activiteit en bloeddruk. Leeftijd, medicatiegebruik, voeding of bestaande gezondheid kunnen samenhangen met zowel lichamelijke activiteit als bloeddruk. Daardoor kan het gevonden verband mede door deze andere factoren worden verklaard.</p>
+<p>Ook een model dat goed voorspelt, toont daarmee nog geen oorzakelijk verband: voorspelling en verklaring zijn niet hetzelfde.</p>
+</section>
+<section id="confounding-een-derde-factor-speelt-mee" class="level3">
+<h3 class="anchored" data-anchor-id="confounding-een-derde-factor-speelt-mee">4.4 Confounding: een derde factor speelt mee</h3>
+<p>Een confounder is een derde variabele die samenhangt met zowel de mogelijke oorzaak (blootstelling) als de uitkomst en daardoor het verband tussen beide kan vertekenen.</p>
+<p>Stel dat onderzoekers vinden dat patiënten die een bepaald geneesmiddel gebruiken vaker in het ziekenhuis worden opgenomen. Dat betekent niet automatisch dat het geneesmiddel de opname veroorzaakt. Het kan zijn dat juist patiënten met ernstigere ziekte het geneesmiddel krijgen. De ernst van de ziekte kan dan een confounder zijn.</p>
+<p>Een handige denkstap is: <strong>welke andere kenmerken kunnen zowel verklaren wie de blootstelling krijgt als wie de uitkomst ontwikkelt?</strong></p>
+</section>
+<section id="wat-zegt-het-onderzoeksontwerp" class="level3">
+<h3 class="anchored" data-anchor-id="wat-zegt-het-onderzoeksontwerp">4.5 Wat zegt het onderzoeksontwerp?</h3>
+<p>Bij een observationeel onderzoek bepalen onderzoekers niet zelf wie een behandeling krijgt. Zij observeren wat er in de praktijk gebeurt. Daardoor kunnen behandelgroepen op belangrijke kenmerken van elkaar verschillen.</p>
+<p>Bij een gerandomiseerde studie worden deelnemers door loting aan behandelgroepen toegewezen. Dat helpt om groepen bij aanvang vergelijkbaar te maken. Ook zo’n studie kan beperkingen hebben, bijvoorbeeld wanneer deelnemers uitvallen, de behandeling niet volgens plan wordt uitgevoerd of de deelnemers weinig lijken op de patiënten in de dagelijkse praktijk.</p>
+<p>Het onderzoeksontwerp bepaalt dus mede hoe sterk een oorzaak-gevolgconclusie kan zijn. Geen enkel ontwerp maakt kritisch beoordelen overbodig.</p>
+</section>
+<section id="vragen-bij-een-gevonden-verband" class="level3">
+<h3 class="anchored" data-anchor-id="vragen-bij-een-gevonden-verband">4.6 Vragen bij een gevonden verband</h3>
+<ul>
+<li>Welke twee variabelen worden met elkaar vergeleken?</li>
+<li>Welke variabele is gemeten en welke is de mogelijke oorzaak?</li>
+<li>Ging de mogelijke oorzaak vooraf aan de uitkomst?</li>
+<li>Kunnen andere factoren het verband verklaren?</li>
+<li>Is er sprake van een observationeel of experimenteel onderzoek?</li>
+<li>Past de conclusie bij het onderzoeksontwerp?</li>
+</ul>
+</section>
+<section id="samenvatting-2" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-2">4.7 Samenvatting</h3>
+<p>Correlatie beschrijft een verband, maar bewijst geen oorzaak-gevolgrelatie. Denk bij een gevonden verband aan confounding, omgekeerde causaliteit en toeval. Bekijk de gegevens en het onderzoeksontwerp voordat je een causale conclusie trekt. Een sterke samenhang in data rechtvaardigt dus geen causale conclusie, ook niet wanneer die samenhang in een voorspelmodel wordt gebruikt.</p>
+</section>
+</section>
+<section id="wanneer-kunnen-cijfers-misleiden" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="wanneer-kunnen-cijfers-misleiden"><span class="header-section-number">2.5</span> 5. Wanneer kunnen cijfers misleiden?</h2>
+<section id="een-correct-getal-kan-toch-een-verkeerd-beeld-geven" class="level3">
+<h3 class="anchored" data-anchor-id="een-correct-getal-kan-toch-een-verkeerd-beeld-geven">5.1 Een correct getal kan toch een verkeerd beeld geven</h3>
+<p>Cijfers lijken objectief, maar de manier waarop gegevens worden verzameld, samengevat en gepresenteerd beïnvloedt de indruk die ze geven. Een getal kan correct zijn berekend en toch misleidend worden gebruikt wanneer belangrijke context ontbreekt.</p>
+<p>Let vooral op de volgende vragen: - Wat wordt precies geteld of gemeten? - Bij welke personen is dat gedaan? - Wat is de noemer? - Over welke periode gaat het? - Waarmee wordt vergeleken? - Welke informatie ontbreekt?</p>
+</section>
+<section id="absolute-en-relatieve-verschillen" class="level3">
+<h3 class="anchored" data-anchor-id="absolute-en-relatieve-verschillen">5.2 Absolute en relatieve verschillen</h3>
+<p>Een <a href="./01-BvGZ.html#sec-absoluut-relatief">relatief verschil</a> kan indrukwekkend klinken, terwijl het absolute verschil klein is.</p>
+<p><strong>Fictief voorbeeld:</strong> in een groep zonder behandeling krijgen 2 van de 100 personen een bepaalde uitkomst. In een behandelde groep is dat 1 van de 100 personen.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Zonder behandeling</th>
+<th style="text-align: right;">Met behandeling</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Personen met de uitkomst</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>Totaal aantal personen</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="odd">
+<td>Risico</td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">1%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Het risico daalt van 2% naar 1%.</li>
+<li>Het <strong>absolute verschil</strong> is 1 procentpunt.</li>
+<li>De <strong>relatieve daling</strong> is 50% ten opzichte van het oorspronkelijke risico.</li>
+</ul>
+<p>De formulering <em>“de behandeling halveert het risico”</em> is dus rekenkundig juist in dit voorbeeld, maar zonder de absolute aantallen kan de indruk ontstaan dat het om een groot absoluut verschil gaat.</p>
+<p>Vermeld bij medische claims waar mogelijk zowel absolute als relatieve verschillen, en geef aan over welke periode het risico is gemeten.</p>
+</section>
+<section id="let-op-de-noemer" class="level3">
+<h3 class="anchored" data-anchor-id="let-op-de-noemer">5.3 Let op de noemer</h3>
+<p>Een percentage is pas betekenisvol als duidelijk is waarop het is gebaseerd.</p>
+<p>Stel: - In ziekenhuis A worden 10 heropnames gezien bij 100 ontslagen patiënten. - In ziekenhuis B worden 12 heropnames gezien bij 200 ontslagen patiënten.</p>
+<p>Ziekenhuis B heeft meer heropnames in absolute aantallen (12 tegenover 10), maar het percentage is lager (6% tegenover 10%). Alleen de aantallen vergelijken geeft dus een andere indruk dan de percentages vergelijken.</p>
+<p>Vraag altijd: <strong>tien van hoeveel?</strong> Controleer ook of de groepen op dezelfde manier zijn samengesteld en of dezelfde definitie en meetperiode zijn gebruikt.</p>
+</section>
+<section id="gemiddelden-zonder-spreiding-of-context" class="level3">
+<h3 class="anchored" data-anchor-id="gemiddelden-zonder-spreiding-of-context">5.4 Gemiddelden zonder spreiding of context</h3>
+<p>Een gemiddelde beschrijft een groep, maar niet iedere individuele patiënt. Twee groepen kunnen hetzelfde gemiddelde hebben en toch sterk verschillen in spreiding. Ook kunnen twee groepen verschillende gemiddelden hebben terwijl de individuele waarden sterk overlappen.</p>
+<p>Daarom is het vaak belangrijk om naast een gemiddelde ook de spreiding of de verdeling te bekijken. Denk aan <a href="./01-BvGZ.html#sec-standaarddeviatie">SD</a>, <a href="./01-BvGZ.html#sec-iqr">IQR</a>, een <a href="./01-BvGZ.html#sec-boxplot">boxplot</a> of een <a href="./01-BvGZ.html#sec-histogram">histogram</a>. Welke samenvatting passend is, hangt af van de vorm van de verdeling en de onderzoeksvraag.</p>
+</section>
+<section id="misleidende-grafieken" class="level3">
+<h3 class="anchored" data-anchor-id="misleidende-grafieken">5.5 Misleidende grafieken</h3>
+<p>Grafieken kunnen verschillen groter of kleiner laten lijken dan ze zijn. Let bijvoorbeeld op: - Een <a href="./01-BvGZ.html#sec-afgesneden-as">y-as die niet bij nul begint</a> in een staafdiagram. - Verschillende schaalverdelingen in grafieken die met elkaar worden vergeleken. - Het weglaten van relevante groepen of meetmomenten. - Onduidelijke eenheden. - Een grafiek zonder aantallen, periode of bronvermelding.</p>
+<p>Een afgekapt y-asbereik is niet altijd onjuist. Bij een meetreeks kan het bijvoorbeeld nuttig zijn om kleine veranderingen zichtbaar te maken. De schaal moet dan wel duidelijk zijn, zodat de lezer de grootte van het verschil goed kan beoordelen.</p>
+</section>
+<section id="onmogelijke-of-onwaarschijnlijke-waarden" class="level3">
+<h3 class="anchored" data-anchor-id="onmogelijke-of-onwaarschijnlijke-waarden">5.6 Onmogelijke of onwaarschijnlijke waarden</h3>
+<p>Sommige uitkomsten zijn logisch of rekenkundig onmogelijk, bijvoorbeeld: - Een negatieve leeftijd. - Een gemiddelde dat buiten het mogelijke bereik van de variabele valt. - Een percentage boven 100% wanneer het gaat om het aandeel personen met een kenmerk binnen één groep. - Een totaalpercentage dat niet overeenkomt met de categorieën, zonder dat daar een verklaring voor is.</p>
+<p>Een percentage boven 100% kan in andere situaties wel voorkomen, bijvoorbeeld wanneer aantallen gebeurtenissen worden vergeleken met een referentiewaarde of wanneer één persoon meerdere gebeurtenissen kan hebben. Controleer dus altijd hoe een maat is gedefinieerd voordat je besluit dat een getal onmogelijk is.</p>
+</section>
+<section id="conclusies-die-verder-gaan-dan-de-gegevens" class="level3">
+<h3 class="anchored" data-anchor-id="conclusies-die-verder-gaan-dan-de-gegevens">5.7 Conclusies die verder gaan dan de gegevens</h3>
+<p>Een veelvoorkomende denkfout is een conclusie trekken die niet rechtstreeks door de gegevens wordt ondersteund.</p>
+<p>Voorbeelden: - Een onderzoek vindt een verband tussen roken en een longziekte; de conclusie wordt geformuleerd alsof het onderzoek zelf causaliteit heeft aangetoond, terwijl het onderzoeksontwerp dat niet toelaat. - Een behandeling is onderzocht bij een kleine, geselecteerde patiëntengroep; de conclusie wordt toegepast op alle patiënten. - Een gemiddelde verbetert; er wordt geconcludeerd dat iedere patiënt erop vooruitgaat. - Alleen een gunstige uitkomst wordt genoemd, terwijl andere relevante uitkomsten niet worden besproken.</p>
+<p>Maak onderscheid tussen <strong>wat de gegevens laten zien</strong> en <strong>wat de onderzoekers daaruit afleiden</strong>.</p>
+</section>
+<section id="samenvatting-3" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-3">5.8 Samenvatting</h3>
+<p>Cijfers kunnen misleiden door ontbrekende context, onduidelijke noemers, ongeschikte grafieken, samenvattingen zonder spreiding of conclusies die verder gaan dan de gegevens. Vraag steeds: wat wordt precies gemeten, bij wie, over welke periode en ten opzichte van welke vergelijking?</p>
+</section>
+</section>
+<section id="bias-systematische-vertekening-van-onderzoeksresultaten" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="bias-systematische-vertekening-van-onderzoeksresultaten"><span class="header-section-number">2.6</span> 6. Bias: systematische vertekening van onderzoeksresultaten</h2>
+<section id="wat-is-bias" class="level3">
+<h3 class="anchored" data-anchor-id="wat-is-bias">6.1 Wat is bias?</h3>
+<p>Bias is een systematische fout waardoor onderzoeksresultaten op een bepaalde manier worden vertekend. Anders dan toevalsvariatie verdwijnt bias niet vanzelf wanneer de steekproef groter wordt.</p>
+<p>Een onderzoek kan dus veel deelnemers hebben en toch een vertekend resultaat opleveren wanneer de deelnemers op een selectieve manier zijn geworven of de metingen systematisch onjuist zijn uitgevoerd.</p>
+</section>
+<section id="selectiebias" class="level3">
+<h3 class="anchored" data-anchor-id="selectiebias">6.2 Selectiebias</h3>
+<p>Selectiebias ontstaat wanneer de manier waarop deelnemers in een onderzoek terechtkomen samenhangt met kenmerken die relevant zijn voor de onderzoeksvraag. De onderzochte groep kan daardoor systematisch verschillen van de doelpopulatie. Ook kunnen vergelijkingen tussen groepen vertekend raken.</p>
+<p><strong>Voorbeeld:</strong> een online vragenlijst over rookgedrag wordt verspreid via een gezondheidsplatform. Mensen die veel met gezondheid bezig zijn, reageren mogelijk vaker dan mensen die weinig met gezondheid bezig zijn. De antwoorden hoeven daardoor geen goede afspiegeling te zijn van de gehele bevolking.</p>
+<p><strong>Medisch voorbeeld:</strong> een onderzoek naar herstel na een hartinfarct includeert alleen patiënten die naar een gespecialiseerd centrum zijn verwezen. Patiënten die elders worden behandeld of die niet naar het centrum kunnen komen, ontbreken. De onderzochte groep kan daardoor verschillen van alle mensen met een hartinfarct.</p>
+<p>Hetzelfde speelt bij gegevens uit elektronische patiëntendossiers, apps of wearables: wie wél in die data zit, bepaalt mede voor wie de bevindingen gelden.</p>
+</section>
+<section id="informatiebias-en-meetfouten" class="level3">
+<h3 class="anchored" data-anchor-id="informatiebias-en-meetfouten">6.3 Informatiebias en meetfouten</h3>
+<p>Informatiebias ontstaat wanneer gegevens systematisch verkeerd worden gemeten, uitgevraagd of geregistreerd.</p>
+<p>Voorbeelden: - De bloeddruk wordt in de ene groep steeds na rust gemeten en in de andere groep direct na inspanning. - Een meetapparaat is niet goed gekalibreerd. - De ene groep krijgt uitgebreidere diagnostiek dan de andere groep. - De ene groep wordt gevraagd naar rookgedrag over de afgelopen maand en de andere naar rookgedrag gedurende het afgelopen jaar.</p>
+<p>Als de meetmethode tussen groepen verschilt, kan een gevonden verschil (deels) door de meting ontstaan in plaats van door een werkelijk verschil tussen patiënten.</p>
+</section>
+<section id="herinneringsbias-en-uitvalbias" class="level3">
+<h3 class="anchored" data-anchor-id="herinneringsbias-en-uitvalbias">6.4 Herinneringsbias en uitvalbias</h3>
+<ul>
+<li><strong>Herinneringsbias (recall bias):</strong> deelnemers herinneren eerdere blootstellingen of gebeurtenissen niet even goed. Mensen met een aandoening kunnen bijvoorbeeld anders terugdenken aan eerdere klachten of leefgewoonten dan mensen zonder die aandoening.</li>
+<li><strong>Uitvalbias (attrition bias):</strong> deelnemers vallen tijdens het onderzoek uit en die uitval hangt samen met kenmerken of uitkomsten die relevant zijn. Als vooral patiënten met ernstige bijwerkingen stoppen, kan het beeld van de behandeling gunstiger lijken dan het werkelijk is.</li>
+</ul>
+<p>Vraag bij uitval dus niet alleen hoeveel deelnemers ontbreken, maar ook wie er zijn uitgevallen en waarom.</p>
+</section>
+<section id="hoe-kun-je-bias-herkennen-en-beperken" class="level3">
+<h3 class="anchored" data-anchor-id="hoe-kun-je-bias-herkennen-en-beperken">6.5 Hoe kun je bias herkennen en beperken?</h3>
+<p>Let bij het lezen van een onderzoek op: - De herkomst en werving van deelnemers. - De inclusie- en exclusiecriteria. - Verschillen tussen groepen bij aanvang. - De manier waarop metingen zijn uitgevoerd. - Wie de uitkomsten heeft beoordeeld. - Het aantal deelnemers dat uitvalt en de redenen daarvoor. - Of de onderzoekers de beperkingen van hun onderzoek bespreken.</p>
+<p>Onderzoekers kunnen bias proberen te beperken met een passende selectieprocedure, gestandaardiseerde metingen, blindering waar dat mogelijk is en transparante rapportage. Geen enkele maatregel voorkomt alle vormen van bias.</p>
+</section>
+<section id="bias-versus-toevalsvariatie" class="level3">
+<h3 class="anchored" data-anchor-id="bias-versus-toevalsvariatie">6.6 Bias versus toevalsvariatie</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kenmerk</th>
+<th>Toevalsvariatie</th>
+<th>Bias</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Type fout</td>
+<td>Willekeurige fluctuatie</td>
+<td>Systematische vertekening</td>
+</tr>
+<tr class="even">
+<td>Effect van een grotere steekproef</td>
+<td>Wordt doorgaans kleiner</td>
+<td>Verdwijnt niet vanzelf</td>
+</tr>
+<tr class="odd">
+<td>Voorbeeld</td>
+<td>Een steekproefgemiddelde wijkt toevallig af</td>
+<td>Vooral ernstig zieke patiënten worden geïncludeerd</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="samenvatting-4" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-4">6.7 Samenvatting</h3>
+<p>Bias is een systematische vertekening. Selectiebias heeft te maken met de selectie van deelnemers; informatiebias met de meting of registratie van gegevens; uitvalbias met selectieve uitval. Een grotere steekproef lost systematische vertekening niet automatisch op.</p>
+</section>
+</section>
+<section id="statistiek-kritisch-beoordelen-in-de-medische-praktijk" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="statistiek-kritisch-beoordelen-in-de-medische-praktijk"><span class="header-section-number">2.7</span> 7. Statistiek kritisch beoordelen in de medische praktijk</h2>
+<section id="van-getal-naar-klinische-conclusie" class="level3">
+<h3 class="anchored" data-anchor-id="van-getal-naar-klinische-conclusie">7.1 Van getal naar klinische conclusie</h3>
+<p>In wetenschappelijke artikelen, nieuwsberichten en de klinische praktijk worden voortdurend cijfers gebruikt. Als toekomstig arts moet je niet alleen begrijpen wat een getal betekent, maar ook beoordelen of de conclusie die eraan wordt verbonden gerechtvaardigd is.</p>
+<p>Een bruikbare gewoonte is om bij iedere statistische claim drie stappen uit elkaar te houden:</p>
+<ol type="1">
+<li><strong>Waarneming:</strong> wat is er daadwerkelijk gemeten of geteld?</li>
+<li><strong>Interpretatie:</strong> welke betekenis geven de onderzoekers aan de uitkomst?</li>
+<li><strong>Toepassing:</strong> geldt die interpretatie ook voor de patiënt of situatie waarover je een beslissing moet nemen?</li>
+</ol>
+</section>
+<section id="praktisch-stappenplan-voor-het-lezen-van-een-medisch-resultaat" class="level3">
+<h3 class="anchored" data-anchor-id="praktisch-stappenplan-voor-het-lezen-van-een-medisch-resultaat">7.2 Praktisch stappenplan voor het lezen van een medisch resultaat</h3>
+<p>Gebruik de volgende vragen bij een artikel, tabel, figuur of nieuwsbericht:</p>
+<ol type="1">
+<li><strong>Onderzoeksvraag:</strong> welke vraag probeert het onderzoek te beantwoorden?</li>
+<li><strong>Populatie:</strong> op welke patiënten heeft de conclusie betrekking?</li>
+<li><strong>Steekproef:</strong> wie zijn daadwerkelijk onderzocht en hoe zijn zij geselecteerd? Bij een score of model: op welke patiëntenpopulatie is dit gebaseerd, en lijkt die op jouw patiënt?</li>
+<li><strong>Variabelen:</strong> wat is gemeten en hoe zijn de variabelen gedefinieerd?</li>
+<li><strong>Onderzoeksontwerp:</strong> gaat het om observationeel onderzoek of een interventiestudie?</li>
+<li><strong>Resultaten:</strong> wat zijn de aantallen, percentages en verschillen tussen groepen?</li>
+<li><strong>Context:</strong> wat zijn de noemer, de meetperiode en de vergelijkingsgroep?</li>
+<li><strong>Datakwaliteit:</strong> ontbreken er gegevens of zijn er opvallende meetwaarden?</li>
+<li><strong>Bias en confounding:</strong> welke systematische vertekeningen of andere verklaringen kunnen een rol spelen?</li>
+<li><strong>Conclusie:</strong> gaat de conclusie niet verder dan de gegevens toelaten?</li>
+<li><strong>Toepasbaarheid:</strong> lijken de onderzochte patiënten voldoende op de patiënt voor wie je een beslissing neemt?</li>
+</ol>
+<p>Je hoeft niet op iedere vraag direct een definitief antwoord te hebben. Het herkennen van ontbrekende informatie is zelf al een belangrijk onderdeel van kritisch lezen.</p>
+</section>
+<section id="voorbeeld-een-nieuwsbericht-over-een-behandeling" class="level3">
+<h3 class="anchored" data-anchor-id="voorbeeld-een-nieuwsbericht-over-een-behandeling">7.3 Voorbeeld: een nieuwsbericht over een behandeling</h3>
+<p>Een nieuwsbericht stelt: <strong>“Nieuwe behandeling halveert het risico op ziekenhuisopname.”</strong></p>
+<p>Voordat je deze claim overneemt, wil je weten: - Wat was het risico in de behandelgroep en in de vergelijkingsgroep? - Hoe groot was het absolute verschil? - Hoeveel patiënten deden mee? - Hoe lang werden zij gevolgd? - Hoe zijn patiënten aan de groepen toegewezen? - Welke patiënten deden mee en wie werden uitgesloten? - Was ziekenhuisopname op dezelfde manier vastgesteld in beide groepen? - Geldt het resultaat voor de patiënt die voor je zit?</p>
+<p>Een halvering van het relatieve risico kan belangrijk zijn, maar de betekenis hangt mede af van het oorspronkelijke risico, de onderzoeksopzet en de patiëntengroep.</p>
+</section>
+<section id="klinische-betekenis-en-statistische-uitkomsten" class="level3">
+<h3 class="anchored" data-anchor-id="klinische-betekenis-en-statistische-uitkomsten">7.4 Klinische betekenis en statistische uitkomsten</h3>
+<p>Een verschil in een getal is niet automatisch belangrijk voor de patiënt. Stel dat een behandeling de gemiddelde hartfrequentie met 1 slag per minuut verlaagt. Of dat klinisch relevant is, hangt af van de patiëntengroep, de uitgangssituatie, eventuele andere effecten en de mogelijke nadelen van de behandeling.</p>
+<p>Omgekeerd kan een verschil dat voor patiënten belangrijk lijkt, in een klein onderzoek nog onzeker zijn. Kijk daarom niet alleen naar één getal, maar ook naar de grootte van het verschil, de variatie tussen patiënten, de onderzoeksopzet en de klinische context.</p>
+</section>
+<section id="samenvatting-5" class="level3">
+<h3 class="anchored" data-anchor-id="samenvatting-5">7.5 Samenvatting</h3>
+<p>Een goede beoordeling van medisch onderzoek combineert statistisch inzicht met klinisch redeneren. Kijk niet alleen naar de kop of de conclusie, maar naar de onderzoeksvraag, deelnemers, meetmethode, resultaten, mogelijke vertekening en toepasbaarheid op de patiënt.</p>
+</section>
+</section>
+<section id="eindoverzicht" class="level2" data-number="2.8">
+<h2 data-number="2.8" class="anchored" data-anchor-id="eindoverzicht"><span class="header-section-number">2.8</span> 8. Eindoverzicht</h2>
+<p>De belangrijkste boodschap van dit naslagwerk is dat statistische uitkomsten nooit los van hun context mogen worden geïnterpreteerd.</p>
+<ul>
+<li><strong>Steekproef en populatie:</strong> voor wie gelden de resultaten?</li>
+<li><strong>Dataverkenning:</strong> wat laten de gegevens daadwerkelijk zien en hoe betrouwbaar zijn ze? Ook wanneer die data achter een score of model liggen?</li>
+<li><strong>Correlatie en causaliteit:</strong> is er alleen een verband of is een oorzakelijke conclusie gerechtvaardigd?</li>
+<li><strong>Misleidende statistiek:</strong> worden cijfers en grafieken volledig en eerlijk gepresenteerd?</li>
+<li><strong>Bias:</strong> kunnen systematische fouten de uitkomsten vertekenen?</li>
+<li><strong>Kritische beoordeling:</strong> past de conclusie bij de gegevens en bij de patiënt?</li>
+</ul>
+</section>
+<section id="oefenen" class="level2" data-number="2.9">
+<h2 data-number="2.9" class="anchored" data-anchor-id="oefenen"><span class="header-section-number">2.9</span> 9. Oefenen</h2>
+<p>Gebruik de onderstaande vragen om te controleren of je de belangrijkste denkstappen kunt toepassen. Probeer steeds eerst zelf een antwoord te formuleren voordat je de uitwerking opent.</p>
+<section id="vraag-1-steekproef-en-populatie" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-1-steekproef-en-populatie">Vraag 1 – Steekproef en populatie</h3>
+<p>Een onderzoek naar een predictie model wat voorspelt welke COPD patient het meeste baat heeft bij welke COPD-behandeling includeert 250 patiënten uit twee academische ziekenhuizen. De onderzoekers concluderen dat hun predictie model geschikt is voor alle mensen met COPD.</p>
+<p><strong>Welke vraag is het belangrijkst bij het beoordelen van deze conclusie?</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Zijn de deelnemers uit de academische ziekenhuizen voldoende vergelijkbaar met de volledige doelpopulatie, bijvoorbeeld met patiënten die in de eerste lijn worden behandeld? Het ontwikkelde model kan waardevol zijn voor academische centra, maar de toepasbaarheid op alle mensen met COPD moet afzonderlijk worden beoordeeld.</p>
+<p>Uit onderzoek blijft bijvoorbeeld dat slechts een klein deel van alle COPD-patiënten in de praktijk voldeed aan de criteria van grote behandeltrials (Kruis et al., 2014). De selectie criteria bij deze trails zorgde dus voor een niet-representatieve steekproef om iets te zeggen voor alle mensen met COPD.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="vraag-2-toevalsvariatie" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-2-toevalsvariatie">Vraag 2 – Toevalsvariatie</h3>
+<p>Twee onderzoekers trekken op dezelfde manier een steekproef uit dezelfde populatie. Hun steekproefgemiddelden voor systolische bloeddruk zijn iets verschillend.</p>
+<p><strong>Moet één van de onderzoekers een fout hebben gemaakt?</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Nee. Verschillende steekproeven bevatten meestal niet exact dezelfde personen. Daardoor kunnen de uitkomsten door toevalsvariatie verschillen, ook wanneer beide onderzoekers zorgvuldig werken.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="vraag-3-dataverkenning" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-3-dataverkenning">Vraag 3 – Dataverkenning</h3>
+<p>In een dataset met bloeddrukmetingen in rust komt een bovendruk waarde van 850 mmHg voor.</p>
+<p><strong>Wat is een verstandige eerste stap?</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Controleer de oorspronkelijke registratie, de eenheid en de meetmethode. Deze waarde is extreem onwaarschijnlijk en wijst mogelijk op een invoer- of meetfout. Verwijder of verander de waarde niet zomar zonder eerst na te gaan wat er is gebeurd. We mogen een onwaarschijnlijke waarde niet zomaar verwijderen.</p>
+<p>Maar, ter vergelijking: MacDougall et al.&nbsp;(1985) maten tijdens zwaar gewichtheffen bij één deelnemer een systolische bloeddruk van ongeveer 480 mmHg tijdens een leg press. Zelfs onder zulke extreme omstandigheden ligt 850 mmHg daar ver boven. We zouden deze waarde van 850 mmHg dus mogelijk wel verwijderen. Zulke onwaarschijnlijke waarden komen overigens vaker voor in elektronische patiëntendossiers. In een datakwaliteitsstudie vonden Wang et al.&nbsp;(2019) duizenden bloeddrukwaarden boven de 500 mmHg.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="vraag-4-correlatie-en-causaliteit" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-4-correlatie-en-causaliteit">Vraag 4 – Correlatie en causaliteit</h3>
+<p>In dossierdata hangt kenmerk Y sterk samen met longaanvallen. Een arts stelt voor om op basis daarvan alle patiënten met Y preventief te behandelen.</p>
+<p><strong>Welke denkfout dreigt hier? Moeten we iedereen met kenmerk Y gaan behandelen?</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Samenhang is geen bewijs dat Y de aanvallen veroorzaakt. Andere factoren of de onderzoeksopzet kunnen het verband verklaren. We moeten correlatie en causaliteit uit elkaar houden.</p>
+<p>Een duidelijk voorbeeld: Jensen et al.&nbsp;(1994) maakten MRI-scans van de wervelkolom bij 98 mensen <strong>zonder</strong> rugpijn. Slechts 36% had een hele set normale tussenwervelschijven; bij een groot deel werden schijfafwijkingen (zoals bulging) gezien. De bevinding schijfafwijking betekent dus niet dat al deze mensen baat hebben bij een hernia-operatie, ze hebben namelijk ook helemaal geen klachten. Een kenmerk rechtvaardigt dus geen automatische behandeling.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="vraag-5-absolute-en-relatieve-verschillen" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-5-absolute-en-relatieve-verschillen">Vraag 5 – Absolute en relatieve verschillen</h3>
+<p>Een nieuwsbericht meldt dat een behandeling het risico op een uitkomst met 50% verlaagt. Het risico daalt van 2% naar 1%.</p>
+<p><strong>Welke aanvullende informatie maakt de claim beter interpreteerbaar?</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Vermeld ook de absolute daling: 1 procentpunt, van 2% naar 1%. Geef daarnaast de aantallen deelnemers, de meetperiode en de onderzochte patiëntengroep. Bij de JUPITER-studie naar een cholesterolverlager werd in de media vaak een relatieve risicodaling van ongeveer 50% benadrukt, terwijl de absolute winst veel kleiner was (zie o.a. Gigerenzer et al., 2007).</p>
+</div>
+</div>
+</div>
+</section>
+<section id="vraag-6-selectiebias" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-6-selectiebias">Vraag 6 – Selectiebias</h3>
+<p>Een vragenlijst over gezondheid wordt alleen verspreid onder bezoekers van een gezondheidswebsite.</p>
+<p><strong>Waarom kan dit de resultaten vertekenen?</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Bezoekers van een gezondheidswebsite kunnen gemiddeld meer met gezondheid bezig zijn dan mensen die de website niet bezoeken. Zij hebben daardoor mogelijk een andere leefstijl of andere gezondheidskenmerken. De antwoorden hoeven geen goede afspiegeling van de gehele bevolking te zijn.</p>
+<p>Een klassiek voorbeeld is de Literary Digest-peiling uit 1936: miljoenen antwoorden voorspelden toch de verkeerde verkiezingsuitslag in de Verenigde Staten door selectie- en non-responsebias. Bij online gezondheidsvragenlijsten speelt dezelfde zelfselectie (Eysenbach, 2004).</p>
+</div>
+</div>
+</div>
+</section>
+<section id="vraag-7-conclusie-beoordelen" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-7-conclusie-beoordelen">Vraag 7 – Conclusie beoordelen</h3>
+<p>Een observationeel onderzoek vindt dat vrouwen met diabetes vaker borstkanker krijgen dan vrouwen zonder diabetes. De onderzoekers concluderen dat diabetes borstkanker veroorzaakt.</p>
+<p><strong>Welke alternatieve verklaring moet je in ieder geval overwegen?</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Detection bias (meer opsporing). Vrouwen met diabetes komen vaker bij de dokter en kunnen daardoor vaker mammografie of ander onderzoek krijgen. Dan wordt bestaande kanker eerder ontdekt, zonder dat diabetes de kanker hoeft te veroorzaken.</p>
+<p>In Taiwanese gegevens verdween een groot deel van het verband tussen diabetes en borstkanker na correctie voor dit soort onderzoeken (Tseng, 2014).</p>
+<p>Ook confounding (bijvoorbeeld door leeftijd of overgewicht) blijft een mogelijke verklaring. Het verband bewijst dus niet automatisch causaliteit.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="vraag-8-kritisch-lezen" class="level3">
+<h3 class="anchored" data-anchor-id="vraag-8-kritisch-lezen">Vraag 8 – Kritisch lezen</h3>
+<p>Een figuur laat zien dat de gemiddelde bloeddruk in een behandelgroep daalt. Er wordt geen informatie gegeven over het aantal deelnemers, de spreiding of een vergelijkingsgroep.</p>
+<p><strong>Noem twee redenen waarom je voorzichtig moet zijn met de conclusie dat de behandeling werkt.</strong></p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Opmerking</span>Bekijk de uitwerking
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Zonder het aantal deelnemers en de spreiding is niet duidelijk hoe stabiel of representatief het gemiddelde is. Zonder vergelijkingsgroep kun je bovendien niet goed beoordelen of de daling door de behandeling komt of bijvoorbeeld door spontaan herstel, andere zorg of veranderingen in meetomstandigheden.</p>
+<p>Bij bloeddruk daalt een hoog eerste meetgemiddelde bij herhaalde meting vaak al door regressie naar het midden, ook zonder behandeling (Bland &amp; Altman, 1994).</p>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/educationteamjc\.github\.io\/naslagwerk_gnk\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollbare code","output":"Scrollbare uitvoer"};
+  </script>
+<nav class="page-navigation" aria-label="Pagina">
+  <div class="nav-page nav-page-previous">
+      <a href="./01-BvGZ.html" class="pagination-link" aria-label="Basis van Gezondheid en Ziekte">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Basis van Gezondheid en Ziekte</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
