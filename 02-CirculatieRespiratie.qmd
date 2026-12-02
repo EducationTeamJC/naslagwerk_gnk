@@ -49,9 +49,9 @@ De student kan statistische gegevens uit medisch-wetenschappelijk onderzoek **kr
 8. Uitleggen wat selectiebias is en hoe dit de interpretatie en generaliseerbaarheid van onderzoeksresultaten kan beïnvloeden.
 9. Statistische gegevens uit wetenschappelijke artikelen, de media en de klinische praktijk kritisch beoordelen.
 
-## 2. Van steekproef naar populatie
+## Van steekproef naar populatie
 
-### 2.1 De onderzoeksvraag bepaalt over wie je iets wilt zeggen
+### De onderzoeksvraag bepaalt over wie je iets wilt zeggen
 
 Stel: een onderzoeker wil weten hoe hoog de systolische bloeddruk gemiddeld is bij volwassenen met hypertensie in Nederland. Het is niet haalbaar om bij iedere volwassene met hypertensie in Nederland een bloeddrukmeting te doen. Daarom onderzoek de onderzoeker slechts een deel van deze groep: de steekproef.
 
@@ -63,7 +63,7 @@ Het is belangrijk om vooraf precies te bepalen over wie je met je onderzoek een 
 
 De doelpopulatie en de onderzochte steekproef zijn dus niet hetzelfde. Bij het lezen van een onderzoek moet je steeds nagaan hoe groot de afstand tussen beide groepen is.
 
-### 2.2 Representativiteit: wie doet er mee?
+### Representativiteit: wie doet er mee?
 
 Een steekproef is bruikbaar voor een bepaalde onderzoeksvraag en doelpopulatie, wanneer de deelnemers voldoende overeenkomen qua kenmerken die relevant zijn voor die vraag. Dit noemen we representativiteit. 
 
@@ -73,7 +73,7 @@ Een **aselecte steekproef** wordt geselecteerd met een toevalsprocedure. Dat kan
 
 Let op: Een dataset kan voor de ene vraag goed bruikbaar zijn en voor een andere vraag minder geschikt. Een gedane steekproef kan dus representatief zijn voor bepaalde vragen en voor andere niet.
 
-### 2.3 Toevalsvariatie: een andere steekproef geeft andere uitkomsten
+### Toevalsvariatie: een andere steekproef geeft andere uitkomsten
 
 Zelfs wanneer deelnemers op een geschikte manier worden geselecteerd, zal een andere steekproef meestal niet exact dezelfde uitkomst geven. Dit heet toevalsvariatie of steekproefvariatie.
 
@@ -112,7 +112,7 @@ Een grotere steekproef verkleint meestal de invloed van toevalsvariatie op een g
 
 **Een grotere steekproef lost selectief of onjuist verzamelen van gegevens niet op.** Als vooral patiënten met zeer ernstige COPD worden geïncludeerd, maakt het toevoegen van nog meer vergelijkbare ernstige COPD patiënten de steekproef niet automatisch representatief voor alle mensen met COPD. Er zijn namelijk ook mensen met COPD met minder klachten.
 
-### 2.4 Generaliseerbaarheid: gelden de resultaten ook voor andere patiënten?
+### Generaliseerbaarheid: gelden de resultaten ook voor andere patiënten?
 
 Generaliseerbaarheid beschrijft in hoeverre onderzoeksresultaten toepasbaar zijn op andere patiënten of op de doelpopulatie. Dit vraagt om een inhoudelijke beoordeling. Stel jezelf bij een onderzoek de volgende vragen:
 
@@ -127,7 +127,7 @@ Generaliseerbaarheid beschrijft in hoeverre onderzoeksresultaten toepasbaar zijn
 
 Generaliseerbaarheid gaat dus ook over de vraag of de patiënten in de onderzoeks- of trainingsdata voldoende lijken op de patiënt voor wie je de uitkomst wilt gebruiken.
 
-### 2.5 Denkstap bij het lezen van een artikel
+### Denkstap bij het lezen van een artikel
 
 Een artikel vermeldt: *“Het SMART2-risicomodel identificeerde twee keer zoveel patiënten bij wie een intensieve behandeling effectief bleek.”*
 
@@ -142,7 +142,7 @@ Een conclussie of resultaat is pas goed te interpreteren wanneer je deze context
 
 Stel dezelfde vragen wanneer een artikel bijvoorbeeld stelt *“De gemiddelde systolische bloeddruk daalde na behandeling met 8 mmHg.”*.
 
-### 2.6 Samenvatting
+### Samenvatting
 
 - De populatie is de groep waarover je iets wilt weten; de steekproef bestaat uit de daadwerkelijk onderzochte personen.
 - Representativiteit gaat over de overeenkomst tussen steekproef en doelpopulatie voor de onderzoeksvraag.
@@ -150,9 +150,9 @@ Stel dezelfde vragen wanneer een artikel bijvoorbeeld stelt *“De gemiddelde sy
 - Een grotere steekproef verkleint doorgaans toevalsvariatie, maar herstelt geen systematische selectiefout.
 - Generaliseerbaarheid moet je beoordelen aan de hand van de deelnemers, de selectie en de onderzoekscontext.
 
-## 3. Data verkennen en visualiseren
+## Data verkennen en visualiseren
 
-### 3.1 Van ruwe gegevens naar een eerste beeld
+### Van ruwe gegevens naar een eerste beeld
 
 Voordat je een dataset interpreteert, is het verstandig deze systematisch te verkennen. Dit wordt ook wel *exploratory data analysis* genoemd. In data science is dit een vaste eerste stap: eerst de gegevens begrijpen, daarna pas verder interpreteren. Het doel is niet om meteen een verklaring te vinden, maar om eerst te begrijpen wat er in de gegevens staat.
 
@@ -168,7 +168,7 @@ Een praktische volgorde is:
 6. Maak grafieken die passen bij de vraag.
 7. Beschrijf wat je ziet, zonder direct een oorzaak te veronderstellen.
 
-### 3.2 Variabelen: wat wordt er gemeten?
+### Variabelen: wat wordt er gemeten?
 
 Een variabele is een kenmerk dat per persoon of observatie kan verschillen. De basisindeling in [categorische en numerieke variabelen](01-BvGZ.qmd#sec-type-gegevens) is behandeld in [BvGZ](01-BvGZ.qmd#sec-bvgz).
 
@@ -179,7 +179,7 @@ Een variabele is een kenmerk dat per persoon of observatie kan verschillen. De b
 
 Het type variabele bepaalt mede welke samenvatting en grafiek geschikt zijn.
 
-### 3.3 Een dataset eerst controleren
+### Een dataset eerst controleren
 
 Een dataset kan fouten of onvolledige gegevens bevatten. Denk aan:
 - Een bloeddruk van 850 mmHg door een invoerfout.
@@ -191,7 +191,7 @@ Een dataset kan fouten of onvolledige gegevens bevatten. Denk aan:
 
 Ontbrekende waarden mag je niet automatisch vervangen door nul of door het gemiddelde. Nul kan een echte waarde betekenen, terwijl een ontbrekende meting betekent dat de waarde niet bekend is. Bovendien kan het ontbreken van gegevens samenhangen met de gezondheidstoestand van de patiënt.
 
-### 3.4 Beschrijvende statistiek toepassen
+### Beschrijvende statistiek toepassen
 
 In [BvGZ](01-BvGZ.qmd#sec-bvgz) zijn [gemiddelde](01-BvGZ.qmd#sec-gemiddelde-mediaan), [mediaan](01-BvGZ.qmd#sec-gemiddelde-mediaan), [bereik](01-BvGZ.qmd#sec-spreidingsbreedte), [standaarddeviatie](01-BvGZ.qmd#sec-standaarddeviatie) en [interkwartielafstand](01-BvGZ.qmd#sec-iqr) besproken. Hier gebruiken we die maten om medische gegevens te vergelijken.
 
@@ -228,7 +228,7 @@ bloeddruk |>
 
 De tabel beschrijft de bloeddruk in beide groepen. Je ziet niet alleen de gemiddelden, maar ook de spreiding en de mediaan. Een verschil tussen groepsgemiddelden bewijst op zichzelf niet dat de interventie het verschil heeft veroorzaakt. Daarvoor moet je onder andere weten hoe de groepen zijn samengesteld en of er andere relevante verschillen tussen de groepen bestaan.
 
-### 3.5 Kies een grafiek die bij je vraag past
+### Kies een grafiek die bij je vraag past
 
 De belangrijkste [grafiektypen](01-BvGZ.qmd#sec-welke-grafiek) zijn in [BvGZ](01-BvGZ.qmd#sec-bvgz) geïntroduceerd. Hieronder ligt de nadruk op het toepassen ervan bij medische vragen.
 
@@ -271,7 +271,7 @@ ggplot(bloeddruk, aes(x = groep, y = systolisch, fill = groep)) +
 
 Een [boxplot](01-BvGZ.qmd#sec-boxplot) toont de [mediaan](01-BvGZ.qmd#sec-gemiddelde-mediaan), de kwartielen en mogelijke [uitschieters](01-BvGZ.qmd#sec-uitschieters) volgens de gebruikte boxplotdefinitie. Een punt buiten de whiskers is niet automatisch een meetfout. Controleer zo'n waarde in de context van de dataset.
 
-### 3.6 Vergelijk groepen zorgvuldig
+### Vergelijk groepen zorgvuldig
 
 Een verschil tussen twee groepen kan op meerdere manieren zichtbaar worden gemaakt. Kijk niet alleen naar één samenvattend getal. Let ook op:
 - De omvang van beide groepen.
@@ -282,13 +282,13 @@ Een verschil tussen twee groepen kan op meerdere manieren zichtbaar worden gemaa
 
 Een groepsgemiddelde beschrijft niet iedere individuele patiënt. Twee groepen kunnen hetzelfde gemiddelde hebben en toch heel verschillende verdelingen. Omgekeerd kunnen gemiddelden verschillen terwijl de individuele waarden sterk overlappen.
 
-### 3.7 Samenvatting
+### Samenvatting
 
 Verken een dataset in een vaste volgorde: controleer de opbouw en datakwaliteit, bepaal het type variabelen, vat gegevens samen en kies passende grafieken. Beschrijf eerst wat je daadwerkelijk ziet. Een patroon in de gegevens is een aanleiding voor verder onderzoek, niet automatisch een verklaring. Goede dataverkenning en controle op datakwaliteit zijn daarmee ook een voorwaarde om scores of modellen op waarde te schatten.
 
-## 4. Verbanden: correlatie en causaliteit
+## Verbanden: correlatie en causaliteit
 
-### 4.1 Wat betekent een verband?
+### Wat betekent een verband?
 
 Soms wil je weten of twee kenmerken samenhangen. Bijvoorbeeld:
 - Hangt leeftijd samen met systolische bloeddruk?
@@ -297,7 +297,7 @@ Soms wil je weten of twee kenmerken samenhangen. Bijvoorbeeld:
 
 Een spreidingsdiagram kan een eerste indruk geven van het verband tussen twee numerieke variabelen.
 
-### 4.2 Correlatie
+### Correlatie
 
 Correlatie beschrijft de richting en sterkte van een lineair verband tussen twee numerieke variabelen. De Pearson-correlatiecoëfficiënt, aangeduid met *r*, loopt van -1 tot +1.
 
@@ -328,7 +328,7 @@ ggplot(relatie, aes(x = leeftijd, y = systolisch)) +
 
 De figuur laat in deze gesimuleerde gegevens een positief verband zien. Dat betekent niet dat leeftijd bij iedere individuele patiënt de bloeddruk volledig verklaart.
 
-### 4.3 Correlatie betekent niet automatisch causaliteit
+### Correlatie betekent niet automatisch causaliteit
 
 Een verband tussen twee variabelen betekent niet automatisch dat de ene variabele de andere veroorzaakt. Er zijn verschillende mogelijke verklaringen:
 
@@ -341,7 +341,7 @@ Een verband tussen twee variabelen betekent niet automatisch dat de ene variabel
 
 Ook een model dat goed voorspelt, toont daarmee nog geen oorzakelijk verband: voorspelling en verklaring zijn niet hetzelfde.
 
-### 4.4 Confounding: een derde factor speelt mee
+### Confounding: een derde factor speelt mee
 
 Een confounder is een derde variabele die samenhangt met zowel de mogelijke oorzaak (blootstelling) als de uitkomst en daardoor het verband tussen beide kan vertekenen.
 
@@ -349,7 +349,7 @@ Stel dat onderzoekers vinden dat patiënten die een bepaald geneesmiddel gebruik
 
 Een handige denkstap is: **welke andere kenmerken kunnen zowel verklaren wie de blootstelling krijgt als wie de uitkomst ontwikkelt?**
 
-### 4.5 Wat zegt het onderzoeksontwerp?
+### Wat zegt het onderzoeksontwerp?
 
 Bij een observationeel onderzoek bepalen onderzoekers niet zelf wie een behandeling krijgt. Zij observeren wat er in de praktijk gebeurt. Daardoor kunnen behandelgroepen op belangrijke kenmerken van elkaar verschillen.
 
@@ -357,7 +357,7 @@ Bij een gerandomiseerde studie worden deelnemers door loting aan behandelgroepen
 
 Het onderzoeksontwerp bepaalt dus mede hoe sterk een oorzaak-gevolgconclusie kan zijn. Geen enkel ontwerp maakt kritisch beoordelen overbodig.
 
-### 4.6 Vragen bij een gevonden verband
+### Vragen bij een gevonden verband
 
 - Welke twee variabelen worden met elkaar vergeleken?
 - Welke variabele is gemeten en welke is de mogelijke oorzaak?
@@ -366,13 +366,13 @@ Het onderzoeksontwerp bepaalt dus mede hoe sterk een oorzaak-gevolgconclusie kan
 - Is er sprake van een observationeel of experimenteel onderzoek?
 - Past de conclusie bij het onderzoeksontwerp?
 
-### 4.7 Samenvatting
+### Samenvatting
 
 Correlatie beschrijft een verband, maar bewijst geen oorzaak-gevolgrelatie. Denk bij een gevonden verband aan confounding, omgekeerde causaliteit en toeval. Bekijk de gegevens en het onderzoeksontwerp voordat je een causale conclusie trekt. Een sterke samenhang in data rechtvaardigt dus geen causale conclusie, ook niet wanneer die samenhang in een voorspelmodel wordt gebruikt.
 
-## 5. Wanneer kunnen cijfers misleiden?
+## Wanneer kunnen cijfers misleiden?
 
-### 5.1 Een correct getal kan toch een verkeerd beeld geven
+### Een correct getal kan toch een verkeerd beeld geven
 
 Cijfers lijken objectief, maar de manier waarop gegevens worden verzameld, samengevat en gepresenteerd beïnvloedt de indruk die ze geven. Een getal kan correct zijn berekend en toch misleidend worden gebruikt wanneer belangrijke context ontbreekt.
 
@@ -384,7 +384,7 @@ Let vooral op de volgende vragen:
 - Waarmee wordt vergeleken?
 - Welke informatie ontbreekt?
 
-### 5.2 Absolute en relatieve verschillen
+### Absolute en relatieve verschillen
 
 Een [relatief verschil](01-BvGZ.qmd#sec-absoluut-relatief) kan indrukwekkend klinken, terwijl het absolute verschil klein is.
 
@@ -404,7 +404,7 @@ De formulering *“de behandeling halveert het risico”* is dus rekenkundig jui
 
 Vermeld bij medische claims waar mogelijk zowel absolute als relatieve verschillen, en geef aan over welke periode het risico is gemeten.
 
-### 5.3 Let op de noemer
+### Let op de noemer
 
 Een percentage is pas betekenisvol als duidelijk is waarop het is gebaseerd.
 
@@ -416,13 +416,13 @@ Ziekenhuis B heeft meer heropnames in absolute aantallen (12 tegenover 10), maar
 
 Vraag altijd: **tien van hoeveel?** Controleer ook of de groepen op dezelfde manier zijn samengesteld en of dezelfde definitie en meetperiode zijn gebruikt.
 
-### 5.4 Gemiddelden zonder spreiding of context
+### Gemiddelden zonder spreiding of context
 
 Een gemiddelde beschrijft een groep, maar niet iedere individuele patiënt. Twee groepen kunnen hetzelfde gemiddelde hebben en toch sterk verschillen in spreiding. Ook kunnen twee groepen verschillende gemiddelden hebben terwijl de individuele waarden sterk overlappen.
 
 Daarom is het vaak belangrijk om naast een gemiddelde ook de spreiding of de verdeling te bekijken. Denk aan [SD](01-BvGZ.qmd#sec-standaarddeviatie), [IQR](01-BvGZ.qmd#sec-iqr), een [boxplot](01-BvGZ.qmd#sec-boxplot) of een [histogram](01-BvGZ.qmd#sec-histogram). Welke samenvatting passend is, hangt af van de vorm van de verdeling en de onderzoeksvraag.
 
-### 5.5 Misleidende grafieken
+### Misleidende grafieken
 
 Grafieken kunnen verschillen groter of kleiner laten lijken dan ze zijn. Let bijvoorbeeld op:
 - Een [y-as die niet bij nul begint](01-BvGZ.qmd#sec-afgesneden-as) in een staafdiagram.
@@ -433,7 +433,7 @@ Grafieken kunnen verschillen groter of kleiner laten lijken dan ze zijn. Let bij
 
 Een afgekapt y-asbereik is niet altijd onjuist. Bij een meetreeks kan het bijvoorbeeld nuttig zijn om kleine veranderingen zichtbaar te maken. De schaal moet dan wel duidelijk zijn, zodat de lezer de grootte van het verschil goed kan beoordelen.
 
-### 5.6 Onmogelijke of onwaarschijnlijke waarden
+### Onmogelijke of onwaarschijnlijke waarden
 
 Sommige uitkomsten zijn logisch of rekenkundig onmogelijk, bijvoorbeeld:
 - Een negatieve leeftijd.
@@ -443,7 +443,7 @@ Sommige uitkomsten zijn logisch of rekenkundig onmogelijk, bijvoorbeeld:
 
 Een percentage boven 100% kan in andere situaties wel voorkomen, bijvoorbeeld wanneer aantallen gebeurtenissen worden vergeleken met een referentiewaarde of wanneer één persoon meerdere gebeurtenissen kan hebben. Controleer dus altijd hoe een maat is gedefinieerd voordat je besluit dat een getal onmogelijk is.
 
-### 5.7 Conclusies die verder gaan dan de gegevens
+### Conclusies die verder gaan dan de gegevens
 
 Een veelvoorkomende denkfout is een conclusie trekken die niet rechtstreeks door de gegevens wordt ondersteund.
 
@@ -455,19 +455,19 @@ Voorbeelden:
 
 Maak onderscheid tussen **wat de gegevens laten zien** en **wat de onderzoekers daaruit afleiden**.
 
-### 5.8 Samenvatting
+### Samenvatting
 
 Cijfers kunnen misleiden door ontbrekende context, onduidelijke noemers, ongeschikte grafieken, samenvattingen zonder spreiding of conclusies die verder gaan dan de gegevens. Vraag steeds: wat wordt precies gemeten, bij wie, over welke periode en ten opzichte van welke vergelijking?
 
-## 6. Bias: systematische vertekening van onderzoeksresultaten
+## Bias: systematische vertekening van onderzoeksresultaten
 
-### 6.1 Wat is bias?
+### Wat is bias?
 
 Bias is een systematische fout waardoor onderzoeksresultaten op een bepaalde manier worden vertekend. Anders dan toevalsvariatie verdwijnt bias niet vanzelf wanneer de steekproef groter wordt.
 
 Een onderzoek kan dus veel deelnemers hebben en toch een vertekend resultaat opleveren wanneer de deelnemers op een selectieve manier zijn geworven of de metingen systematisch onjuist zijn uitgevoerd.
 
-### 6.2 Selectiebias
+### Selectiebias
 
 Selectiebias ontstaat wanneer de manier waarop deelnemers in een onderzoek terechtkomen samenhangt met kenmerken die relevant zijn voor de onderzoeksvraag. De onderzochte groep kan daardoor systematisch verschillen van de doelpopulatie. Ook kunnen vergelijkingen tussen groepen vertekend raken.
 
@@ -477,7 +477,7 @@ Selectiebias ontstaat wanneer de manier waarop deelnemers in een onderzoek terec
 
 Hetzelfde speelt bij gegevens uit elektronische patiëntendossiers, apps of wearables: wie wél in die data zit, bepaalt mede voor wie de bevindingen gelden.
 
-### 6.3 Informatiebias en meetfouten
+### Informatiebias en meetfouten
 
 Informatiebias ontstaat wanneer gegevens systematisch verkeerd worden gemeten, uitgevraagd of geregistreerd.
 
@@ -489,14 +489,14 @@ Voorbeelden:
 
 Als de meetmethode tussen groepen verschilt, kan een gevonden verschil (deels) door de meting ontstaan in plaats van door een werkelijk verschil tussen patiënten.
 
-### 6.4 Herinneringsbias en uitvalbias
+### Herinneringsbias en uitvalbias
 
 - **Herinneringsbias (recall bias):** deelnemers herinneren eerdere blootstellingen of gebeurtenissen niet even goed. Mensen met een aandoening kunnen bijvoorbeeld anders terugdenken aan eerdere klachten of leefgewoonten dan mensen zonder die aandoening.
 - **Uitvalbias (attrition bias):** deelnemers vallen tijdens het onderzoek uit en die uitval hangt samen met kenmerken of uitkomsten die relevant zijn. Als vooral patiënten met ernstige bijwerkingen stoppen, kan het beeld van de behandeling gunstiger lijken dan het werkelijk is.
 
 Vraag bij uitval dus niet alleen hoeveel deelnemers ontbreken, maar ook wie er zijn uitgevallen en waarom.
 
-### 6.5 Hoe kun je bias herkennen en beperken?
+### Hoe kun je bias herkennen en beperken?
 
 Let bij het lezen van een onderzoek op:
 - De herkomst en werving van deelnemers.
@@ -509,7 +509,7 @@ Let bij het lezen van een onderzoek op:
 
 Onderzoekers kunnen bias proberen te beperken met een passende selectieprocedure, gestandaardiseerde metingen, blindering waar dat mogelijk is en transparante rapportage. Geen enkele maatregel voorkomt alle vormen van bias.
 
-### 6.6 Bias versus toevalsvariatie
+### Bias versus toevalsvariatie
 
 | Kenmerk | Toevalsvariatie | Bias |
 |---|---|---|
@@ -517,13 +517,13 @@ Onderzoekers kunnen bias proberen te beperken met een passende selectieprocedure
 | Effect van een grotere steekproef | Wordt doorgaans kleiner | Verdwijnt niet vanzelf |
 | Voorbeeld | Een steekproefgemiddelde wijkt toevallig af | Vooral ernstig zieke patiënten worden geïncludeerd |
 
-### 6.7 Samenvatting
+### Samenvatting
 
 Bias is een systematische vertekening. Selectiebias heeft te maken met de selectie van deelnemers; informatiebias met de meting of registratie van gegevens; uitvalbias met selectieve uitval. Een grotere steekproef lost systematische vertekening niet automatisch op.
 
-## 7. Statistiek kritisch beoordelen in de medische praktijk
+## Statistiek kritisch beoordelen in de medische praktijk
 
-### 7.1 Van getal naar klinische conclusie
+### Van getal naar klinische conclusie
 
 In wetenschappelijke artikelen, nieuwsberichten en de klinische praktijk worden voortdurend cijfers gebruikt. Als toekomstig arts moet je niet alleen begrijpen wat een getal betekent, maar ook beoordelen of de conclusie die eraan wordt verbonden gerechtvaardigd is.
 
@@ -533,7 +533,7 @@ Een bruikbare gewoonte is om bij iedere statistische claim drie stappen uit elka
 2. **Interpretatie:** welke betekenis geven de onderzoekers aan de uitkomst?
 3. **Toepassing:** geldt die interpretatie ook voor de patiënt of situatie waarover je een beslissing moet nemen?
 
-### 7.2 Praktisch stappenplan voor het lezen van een medisch resultaat
+### Praktisch stappenplan voor het lezen van een medisch resultaat
 
 Gebruik de volgende vragen bij een artikel, tabel, figuur of nieuwsbericht:
 
@@ -551,7 +551,7 @@ Gebruik de volgende vragen bij een artikel, tabel, figuur of nieuwsbericht:
 
 Je hoeft niet op iedere vraag direct een definitief antwoord te hebben. Het herkennen van ontbrekende informatie is zelf al een belangrijk onderdeel van kritisch lezen.
 
-### 7.3 Voorbeeld: een nieuwsbericht over een behandeling
+### Voorbeeld: een nieuwsbericht over een behandeling
 
 Een nieuwsbericht stelt: **“Nieuwe behandeling halveert het risico op ziekenhuisopname.”**
 
@@ -567,17 +567,17 @@ Voordat je deze claim overneemt, wil je weten:
 
 Een halvering van het relatieve risico kan belangrijk zijn, maar de betekenis hangt mede af van het oorspronkelijke risico, de onderzoeksopzet en de patiëntengroep.
 
-### 7.4 Klinische betekenis en statistische uitkomsten
+### Klinische betekenis en statistische uitkomsten
 
 Een verschil in een getal is niet automatisch belangrijk voor de patiënt. Stel dat een behandeling de gemiddelde hartfrequentie met 1 slag per minuut verlaagt. Of dat klinisch relevant is, hangt af van de patiëntengroep, de uitgangssituatie, eventuele andere effecten en de mogelijke nadelen van de behandeling.
 
 Omgekeerd kan een verschil dat voor patiënten belangrijk lijkt, in een klein onderzoek nog onzeker zijn. Kijk daarom niet alleen naar één getal, maar ook naar de grootte van het verschil, de variatie tussen patiënten, de onderzoeksopzet en de klinische context.
 
-### 7.5 Samenvatting
+### Samenvatting
 
 Een goede beoordeling van medisch onderzoek combineert statistisch inzicht met klinisch redeneren. Kijk niet alleen naar de kop of de conclusie, maar naar de onderzoeksvraag, deelnemers, meetmethode, resultaten, mogelijke vertekening en toepasbaarheid op de patiënt.
 
-## 8. Eindoverzicht
+## Eindoverzicht
 
 De belangrijkste boodschap van dit naslagwerk is dat statistische uitkomsten nooit los van hun context mogen worden geïnterpreteerd.
 
@@ -588,7 +588,7 @@ De belangrijkste boodschap van dit naslagwerk is dat statistische uitkomsten noo
 - **Bias:** kunnen systematische fouten de uitkomsten vertekenen?
 - **Kritische beoordeling:** past de conclusie bij de gegevens en bij de patiënt?
 
-## 9. Oefenen
+## Oefenen
 
 Gebruik de onderstaande vragen om te controleren of je de belangrijkste denkstappen kunt toepassen. Probeer steeds eerst zelf een antwoord te formuleren voordat je de uitwerking opent.
 
