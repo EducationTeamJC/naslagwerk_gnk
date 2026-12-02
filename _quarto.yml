@@ -11,7 +11,7 @@ book:
   chapters:
     - index.qmd
     - 01-BvGZ.qmd
-    # - 02-CirculatieRespiratie.qmd
+    - 02-CirculatieRespiratie.qmd
   page-navigation: true
   search: true
   sidebar:

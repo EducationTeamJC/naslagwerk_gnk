@@ -26,7 +26,7 @@ jobs:
 
       - name: Install R packages
         run: |
-          pkgs <- c("ggplot2", "patchwork", "knitr", "rmarkdown")
+          pkgs <- c("ggplot2", "patchwork", "dplyr", "knitr", "rmarkdown")
           install.packages(pkgs, dependencies = TRUE)
           missing <- setdiff(pkgs, rownames(installed.packages()))
           if (length(missing)) {

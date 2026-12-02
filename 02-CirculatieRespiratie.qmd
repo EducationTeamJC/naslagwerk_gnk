@@ -5,6 +5,7 @@
 #| include: false
 library(ggplot2)
 library(patchwork)
+library(dplyr)
 
 theme_set(theme_minimal(base_size = 12) +
   theme(
