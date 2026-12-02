@@ -129,16 +129,16 @@ Generaliseerbaarheid gaat dus ook over de vraag of de patiënten in de onderzoek
 
 ### 2.5 Denkstap bij het lezen van een artikel
 
-Een artikel vermeldt: *“Het SMART2-risicomodel identificeerde twee keer zoveel patiënten bij wie een intensieve behandeling geïndiceerd bleek.”*
+Een artikel vermeldt: *“Het SMART2-risicomodel identificeerde twee keer zoveel patiënten bij wie een intensieve behandeling effectief bleek.”*
 
-Voordat je deze uitkomst toepast, wil je weten:
-- Bij welke patiënten is dit gemeten?
+Voordat je bevindingen uit dit artikel gaat gebruiken in de praktijk wil je weten:
+- Bij welke patiënten is dit gemeten/gevonden?
 - Hoeveel patiënten deden mee?
 - Hoe zijn zij geselecteerd?
 - Was er een vergelijkingsgroep?
 - Is de onderzochte groep vergelijkbaar met de patiënten voor wie je de tool of behandeling overweegt?
 
-Een conclussie is pas goed te interpreteren wanneer je deze context kent.
+Een conclussie of resultaat is pas goed te interpreteren wanneer je deze context kent.
 
 Stel dezelfde vragen wanneer een artikel bijvoorbeeld stelt *“De gemiddelde systolische bloeddruk daalde na behandeling met 8 mmHg.”*.
 
