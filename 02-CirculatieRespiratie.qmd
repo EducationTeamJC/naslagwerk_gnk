@@ -123,7 +123,7 @@ Generaliseerbaarheid beschrijft in hoeverre onderzoeksresultaten toepasbaar zijn
 - Vonden de metingen plaats in een gespecialiseerd centrum of in de dagelijkse zorg?
 - Lijkt de patiënt op wie je de uitkomst wilt toepassen voldoende op de deelnemers aan het onderzoek?
 
-**Voorbeeld:** een behandeling blijkt in een onderzoek effectiever bij mensen met een specifiek type slagaderverkalking na een biopt in een gespecialiseerd ziekenhuis. Dat is relevante informatie. Voor toepassing bij een patiënt in de huisartsenpraktijk moet je echter nagaan of de onderzochte patiënten vergelijkbaar zijn en of het type slagaderverkalking bij deze patiënten uberhaupt (makkelijk) te bepalen is.
+**Voorbeeld:** een behandeling blijkt in een onderzoek effectiever bij mensen met een specifiek type longfibrose na een longbiopt in een gespecialiseerd ziekenhuis. Dat is relevante informatie. Voor toepassing bij alle patiënten in Nederland moet je echter nagaan of de onderzochte patiënten vergelijkbaar zijn en of het type longfibrose bij deze patiënten uberhaupt (makkelijk) te bepalen is.
 
 Generaliseerbaarheid gaat dus ook over de vraag of de patiënten in de onderzoeks- of trainingsdata voldoende lijken op de patiënt voor wie je de uitkomst wilt gebruiken.
 
